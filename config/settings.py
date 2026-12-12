@@ -193,5 +193,24 @@ FRONTEND_REVALIDATE_SECRET = env('FRONTEND_REVALIDATE_SECRET', default='')
 # Shared secret the frontend sends to store contact form messages (POST /api/v1/contact/).
 CMS_API_TOKEN = env('CMS_API_TOKEN', default='')
 
+# The test suite exercises the template's public pages, so it always starts with headless mode off, whatever
+# the local .env says. Tests of headless mode switch it on themselves (api/tests.py).
+import sys  # noqa: E402
+
+if len(sys.argv) > 1 and sys.argv[1] == 'test':
+    HEADLESS = False
+
 if HEADLESS:
     SITE_INDEXABLE = False
+
+# Admin sign-in (portfolio/admin_login.py). The hint is shown only after repeated failures and lives only in the
+# server's environment, never in the repository.
+ADMIN_PASSWORD_HINT = env('ADMIN_PASSWORD_HINT', default='')
+ADMIN_HINT_AFTER = env.int('ADMIN_HINT_AFTER', default=3)
+ADMIN_LOCKOUT_FAILURES = env.int('ADMIN_LOCKOUT_FAILURES', default=10)
+ADMIN_LOCKOUT_MINUTES = env.int('ADMIN_LOCKOUT_MINUTES', default=15)
+
+# When the admin is served on the site's own domain (prashantadhikari.com/admin/), set ADMIN_COOKIE_PATH=/admin
+# so the public pages never receive its cookies. No trailing slash: it must also match "/admin" itself.
+SESSION_COOKIE_PATH = env('ADMIN_COOKIE_PATH', default='/')
+CSRF_COOKIE_PATH = env('ADMIN_COOKIE_PATH', default='/')

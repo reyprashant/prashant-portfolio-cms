@@ -390,3 +390,19 @@ class PostOrigin(models.Model):
 
     def __str__(self):
         return self.publication
+
+
+class FailedLogin(models.Model):
+    """One failed admin sign-in, kept for 15 minutes, for the password hint and the lockout.
+
+    Only a salted hash of the client address is stored.
+    """
+
+    ip_hash = models.CharField(max_length=64, db_index=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        verbose_name = 'failed sign-in'
+
+    def __str__(self):
+        return f'{self.created_at:%Y-%m-%d %H:%M}'

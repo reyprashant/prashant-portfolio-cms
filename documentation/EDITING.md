@@ -1,6 +1,6 @@
 # Editing the site
 
-Sign in at https://cms.prashantadhikari.com/admin/. Every save appears on prashantadhikari.com within a few seconds. Reload the page to see it.
+Sign in at https://prashantadhikari.com/admin/ with your username. After three wrong passwords the page shows your password hint; after ten, sign-in pauses for 15 minutes. Every save appears on prashantadhikari.com within a few seconds. Reload the page to see it.
 
 ## Where things live
 

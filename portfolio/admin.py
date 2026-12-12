@@ -15,6 +15,27 @@ from core.admin import SiteProfileAdmin as UpstreamSiteProfileAdmin
 from core.models import SiteProfile
 
 from . import models
+from .admin_login import LOGIN_TEMPLATE, wrap_login
+
+# Sign-in page: password hint after repeated failures, lockout (portfolio/admin_login.py).
+admin.site.login_template = LOGIN_TEMPLATE
+admin.site.login = wrap_login(admin.site.login)
+admin.site.site_header = 'prashantadhikari.com'
+admin.site.site_title = 'Site admin'
+admin.site.index_title = 'Dashboard'
+
+# Dashboard order: the site's content first, technical settings last.
+APP_ORDER = ['portfolio', 'blog', 'contact', 'core', 'auth', 'agent_content']
+_upstream_app_list = admin.site.get_app_list
+
+
+def _ordered_app_list(request, app_label=None):
+    apps = _upstream_app_list(request, app_label)
+    rank = {label: position for position, label in enumerate(APP_ORDER)}
+    return sorted(apps, key=lambda app: rank.get(app['app_label'], len(APP_ORDER)))
+
+
+admin.site.get_app_list = _ordered_app_list
 
 # Upstream models with no place on the Next.js site. Their data is kept; only the admin screens are hidden.
 HIDDEN_UPSTREAM = ['core.FocusArea', 'core.Experience', 'core.Certification', 'core.PageText', 'projects.Project']

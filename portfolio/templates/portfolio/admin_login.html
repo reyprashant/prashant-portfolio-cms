@@ -1,0 +1,19 @@
+{% extends "admin/login.html" %}
+{% comment %}
+  The standard admin sign-in page plus: the password hint after repeated failures, the number of tries left,
+  and the lockout message. See portfolio/admin_login.py.
+{% endcomment %}
+
+{% block content %}
+{% if locked_out %}
+  <p class="errornote">Too many failed sign-in attempts from this connection. Try again in {{ minutes }} minutes.</p>
+{% else %}
+  {{ block.super }}
+  {% if password_hint %}
+    <p class="help" style="margin-top:16px">Password hint: <strong>{{ password_hint }}</strong></p>
+  {% endif %}
+  {% if attempts_left is not None and attempts_left <= 5 %}
+    <p class="help">{{ attempts_left }} tr{{ attempts_left|pluralize:"y,ies" }} left before sign-in is locked for a while.</p>
+  {% endif %}
+{% endif %}
+{% endblock %}

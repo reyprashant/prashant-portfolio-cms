@@ -181,3 +181,42 @@ class AdminTests(SeededTestCase):
 
     def test_unused_upstream_screens_are_hidden(self):
         self.assertEqual(self.client.get('/admin/projects/project/').status_code, 404)
+
+
+@override_settings(ADMIN_PASSWORD_HINT='nickname@namefavno', ADMIN_HINT_AFTER=3, ADMIN_LOCKOUT_FAILURES=5,
+                   ADMIN_LOCKOUT_MINUTES=15, **TEST_SETTINGS)
+class AdminLoginTests(TestCase):
+    url = '/admin/login/?next=/admin/'
+
+    def setUp(self):
+        get_user_model().objects.create_superuser('prashant', 'p@example.com', 'right-password')
+
+    def attempt(self, password):
+        return self.client.post(self.url, {'username': 'prashant', 'password': password})
+
+    def test_hint_appears_only_after_repeated_failures(self):
+        self.assertNotContains(self.attempt('wrong'), 'nickname@namefavno')
+        self.assertNotContains(self.attempt('wrong'), 'nickname@namefavno')
+        self.assertContains(self.attempt('wrong'), 'Password hint: <strong>nickname@namefavno</strong>', html=False)
+        # The count belongs to the connection, so reloading the page keeps the hint.
+        self.assertContains(self.client.get('/admin/login/'), 'nickname@namefavno')
+        # Another connection sees no hint.
+        self.assertNotContains(self.client.get('/admin/login/', REMOTE_ADDR='10.9.9.9'), 'nickname')
+
+    def test_lockout_blocks_even_the_right_password(self):
+        for _ in range(5):
+            self.attempt('wrong')
+        response = self.attempt('right-password')
+        self.assertEqual(response.status_code, 429)
+        self.assertContains(response, 'Too many failed sign-in attempts', status_code=429)
+
+    def test_success_clears_the_count_and_opens_the_dashboard(self):
+        self.attempt('wrong')
+        response = self.attempt('right-password')
+        self.assertEqual(response.status_code, 302)
+        from portfolio.models import FailedLogin
+        self.assertFalse(FailedLogin.objects.exists())
+        dashboard = self.client.get('/admin/')
+        self.assertContains(dashboard, 'Dashboard')
+        content = dashboard.content.decode()
+        self.assertLess(content.index('Portfolio site'), content.index('Authentication'))

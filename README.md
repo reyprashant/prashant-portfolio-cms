@@ -1,11 +1,11 @@
 # prashant-portfolio-cms
 
-The content management system (CMS) for [prashantadhikari.com](https://prashantadhikari.com). Every piece of text, every image, every list and every blog post on the site is edited here, in the Django admin. The public site itself is a separate Next.js app ([reyprashant/prashant-portfolio](https://github.com/reyprashant/prashant-portfolio)) that reads this CMS through a small JSON API.
+The content management system (CMS) for [prashantadhikari.com](https://prashantadhikari.com). Sign in at **prashantadhikari.com/admin/**. Every piece of text, every image, every list and every blog post on the site is edited here, in the Django admin. The public site itself is a separate Next.js app ([reyprashant/prashant-portfolio](https://github.com/reyprashant/prashant-portfolio)) that reads this CMS through a small JSON API.
 
 This repository started as a clone of [hexa01/django-portfolio-template](https://github.com/hexa01/django-portfolio-template) by Sushan Poudel (MIT licence). The upstream apps are kept unchanged; this project adds two apps on top: `portfolio` and `api`.
 
 ```
- Admin (you) ──edit──▶  Django CMS  (cms.prashantadhikari.com)
+ Admin (you) ──edit──▶  Django CMS  (prashantadhikari.com/admin/, routed by nginx)
                           │  PostgreSQL: content, posts, messages
                           │  media/: uploaded images (WebP)
                           │
@@ -50,7 +50,7 @@ export SECRET_KEY=dev DEBUG=True TIME_ZONE=Asia/Kathmandu CMS_PUBLIC_URL=http://
 .venv/bin/python manage.py runserver 127.0.0.1:8055
 ```
 
-Open http://127.0.0.1:8055/admin/. To see the changes on the site, run the Next.js app with `CMS_URL=http://127.0.0.1:8055` (see the frontend's `docs/CMS.md`).
+Open http://127.0.0.1:8055/admin/, or http://localhost:3000/admin/ when the Next.js app runs with `CMS_URL=http://127.0.0.1:8055` (it forwards /admin to the CMS in development; see the frontend's `docs/CMS.md`).
 
 With Docker and PostgreSQL instead: `cp .env.example .env`, set the values, `docker compose up`, then run the same `import_portfolio` and `createsuperuser` with `docker compose exec web python manage.py ...`.
 
@@ -78,10 +78,10 @@ config/      settings and URLs
 ## Tests
 
 ```bash
-SECRET_KEY=dev DEBUG=True .venv/bin/python manage.py test
+SECRET_KEY=dev .venv/bin/python manage.py test
 ```
 
-The `api` tests cover the import, the API contract, the contact endpoint, headless mode, revalidation and every admin screen. Two upstream tests use PostgreSQL full-text search and fail on SQLite; they pass on PostgreSQL.
+The `api` tests cover the import, the API contract, the contact endpoint, headless mode, revalidation, every admin screen, and sign-in (hint, lockout, dashboard). Two upstream tests use PostgreSQL full-text search and fail on SQLite; they pass on PostgreSQL.
 
 ## Licence
 
