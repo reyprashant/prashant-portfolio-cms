@@ -62,11 +62,15 @@ INSTALLED_APPS = [
     'blog',
     'contact',
     'agent_content',
+    # Headless CMS for the Next.js site (prashantadhikari.com). See documentation/.
+    'portfolio',
+    'api',
 ]
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'whitenoise.middleware.WhiteNoiseMiddleware',
+    'portfolio.middleware.HeadlessMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -100,7 +104,8 @@ WSGI_APPLICATION = 'config.wsgi.application'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
 DATABASES = {
-    'default': env.db('DATABASE_URL'),
+    # PostgreSQL in Docker; a local SQLite file when DATABASE_URL is not set (quick local editing).
+    'default': env.db('DATABASE_URL', default=f'sqlite:///{BASE_DIR / "db.sqlite3"}'),
 }
 
 
@@ -128,7 +133,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = 'en-us'
 
-TIME_ZONE = 'UTC'
+TIME_ZONE = env('TIME_ZONE', default='UTC')
 
 USE_I18N = True
 
@@ -169,3 +174,24 @@ LOGGING = {
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+
+# ---- Headless CMS for the Next.js frontend (portfolio and api apps) -----------------------------------------
+# documentation/CONFIGURATION.md explains each value.
+
+# Redirect the template's own public pages to the frontend; serve only /admin, /api, /media, /static.
+HEADLESS = env.bool('HEADLESS', default=False)
+# The public site, e.g. https://prashantadhikari.com (headless redirects go here).
+FRONTEND_URL = env('FRONTEND_URL', default='')
+# This CMS's own public origin, e.g. https://cms.prashantadhikari.com. Media URLs in the API are made absolute
+# with it so the frontend can load uploaded images.
+CMS_PUBLIC_URL = env('CMS_PUBLIC_URL', default='')
+# Called after every content change so the frontend refreshes at once, e.g.
+# https://prashantadhikari.com/api/revalidate. Both must be set, the secret must match the frontend's.
+FRONTEND_REVALIDATE_URL = env('FRONTEND_REVALIDATE_URL', default='')
+FRONTEND_REVALIDATE_SECRET = env('FRONTEND_REVALIDATE_SECRET', default='')
+# Shared secret the frontend sends to store contact form messages (POST /api/v1/contact/).
+CMS_API_TOKEN = env('CMS_API_TOKEN', default='')
+
+if HEADLESS:
+    SITE_INDEXABLE = False

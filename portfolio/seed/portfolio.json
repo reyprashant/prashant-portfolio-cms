@@ -1,0 +1,1321 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-12T20:20:22.871Z",
+  "profile": {
+    "name": "Prashant Adhikari",
+    "role": "Technical Project Manager",
+    "tagline": "I'm Prashant Adhikari, Technical Project Manager at Diorite Innovation in Pokhara, Nepal. I run tech programmes, events and teams, and I founded Zenox Academy to help learners build skills that get them hired.",
+    "metaDescription": "Technical Project Manager at Diorite Innovation and Founder and CEO of Zenox Academy in Pokhara, Nepal. Leads Agile software projects and teams of 10 to 15 people, and organises tech communities, hackathons and training programmes.",
+    "email": "prashantadhikari1216@gmail.com",
+    "location": "Pokhara, Nepal",
+    "social": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/reyprashant/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/reyprashant"
+      },
+      {
+        "label": "Medium",
+        "url": "https://medium.com/@subash96240"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/rey.prashant/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/subash.junior.96"
+      }
+    ]
+  },
+  "details": {
+    "monogram": "PA",
+    "locality": "Pokhara",
+    "country": "Nepal",
+    "workEmail": "prashantadhikari@dioriteinnovation.com",
+    "phone": "",
+    "roles": [
+      "Technical Project Manager, Diorite Innovation",
+      "Founder and CEO, Zenox Academy",
+      "Founder and Community Lead, AI Community in Nepal"
+    ],
+    "knowsAbout": [
+      "Technical project management",
+      "Agile project management",
+      "Sprint planning",
+      "Stakeholder management",
+      "Requirements analysis",
+      "Process optimization and automation",
+      "Technology education",
+      "Tech community building",
+      "Hackathon organization",
+      "Event management"
+    ],
+    "languages": [
+      "Nepali",
+      "English",
+      "Hindi"
+    ],
+    "alumniOf": "Pokhara University",
+    "heroTitle": "Prashant Adhikari, Technical Project Manager and Tech Entrepreneur",
+    "heroDesktop": {
+      "path": "/images/home/hero-headshot-desktop.webp",
+      "alt": "Prashant Adhikari, smiling, in glasses, a navy blazer and white shirt against a grey studio background",
+      "position": "50% 20%"
+    },
+    "heroMobile": {
+      "path": "/images/home/hero-headshot-mobile.webp",
+      "alt": "Prashant Adhikari, smiling, in glasses, a navy blazer and white shirt against a grey studio background",
+      "position": "50% 10%"
+    }
+  },
+  "pages": [
+    {
+      "key": "home",
+      "label": "Home",
+      "title": "Prashant Adhikari | Technical Project Manager & Zenox Founder",
+      "description": "Prashant Adhikari is a Technical Project Manager at Diorite Innovation, Founder and CEO of Zenox Academy, and a tech community leader in Pokhara, Nepal.",
+      "updated": "2026-12-13"
+    },
+    {
+      "key": "about",
+      "label": "About",
+      "title": "About Prashant Adhikari | Project Manager from Pokhara, Nepal",
+      "description": "The story of Prashant Adhikari, from managing a YouTube news channel in 2019 to founding Zenox Academy in Pokhara: timeline, education, skills and bios.",
+      "updated": "2026-12-13"
+    },
+    {
+      "key": "work",
+      "label": "Work",
+      "title": "Technical Project Manager in Pokhara | Prashant Adhikari",
+      "description": "Prashant Adhikari's work as Technical Project Manager at Diorite Innovation and Founder of Zenox Academy in Pokhara, Nepal, plus his earlier project roles.",
+      "updated": "2026-12-13"
+    },
+    {
+      "key": "community",
+      "label": "Community",
+      "title": "Tech Community Leader in Pokhara | Prashant Adhikari",
+      "description": "Communities and events Prashant Adhikari has led in Pokhara: AI Community in Nepal, Code For Change Pokhara, Leo Club, TechTalk and regional hackathons.",
+      "updated": "2026-12-13"
+    },
+    {
+      "key": "blog",
+      "label": "Blog",
+      "title": "Blog: Leadership and Community Notes | Prashant Adhikari",
+      "description": "Notes from Prashant Adhikari in Pokhara on running programmes, events and teams: what worked, what did not, and what he would do differently next time.",
+      "updated": "2026-11-02"
+    },
+    {
+      "key": "contact",
+      "label": "Contact",
+      "title": "Contact Prashant Adhikari | Pokhara, Nepal",
+      "description": "Get in touch with Prashant Adhikari in Pokhara about organising an event, starting a programme, project management, or advice on getting into tech.",
+      "updated": "2026-12-13"
+    },
+    {
+      "key": "privacy",
+      "label": "Privacy",
+      "title": "Privacy Policy | Prashant Adhikari",
+      "description": "How Prashant Adhikari's personal website in Pokhara handles contact form messages, analytics consent and cookies, and how to ask about your data.",
+      "updated": "2026-12-13"
+    }
+  ],
+  "sections": [
+    {
+      "key": "home.hero",
+      "note": "Home: big tagline and the two buttons",
+      "heading": [
+        "BUILDING POKHARA'S",
+        "NEXT BUILDERS."
+      ],
+      "accentLine": 1,
+      "cta": {
+        "label": "Work with me",
+        "href": "/contact"
+      },
+      "secondary": {
+        "label": "Read my story",
+        "href": "/about"
+      }
+    },
+    {
+      "key": "home.whatIDo",
+      "note": "Home: What I do",
+      "eyebrow": "What I do",
+      "heading": [
+        "THREE KINDS",
+        "OF WORK."
+      ],
+      "intro": "Most weeks I'm doing some mix of these. Hover over a card, or tap it, for the short version of each."
+    },
+    {
+      "key": "home.programmes",
+      "note": "Home: numbers and programmes",
+      "eyebrow": "Track record",
+      "heading": [
+        "THE NUMBERS AND",
+        "THE PROGRAMMES."
+      ],
+      "intro": "Most of what I do can be counted. These are the programmes I have run and the figures behind each one, starting with the one I am proudest of.",
+      "cta": {
+        "label": "Read my story",
+        "href": "/about"
+      }
+    },
+    {
+      "key": "home.organisations",
+      "note": "Home: organisations list",
+      "eyebrow": "Organisations",
+      "heading": [
+        "WHERE I'VE WORKED",
+        "AND LED."
+      ],
+      "intro": "The companies, communities and institutions behind the work on this site, and what I do or did at each."
+    },
+    {
+      "key": "home.communityBand",
+      "note": "Home: community band",
+      "eyebrow": "Community",
+      "heading": [
+        "GOOD THINGS HAPPEN",
+        "WHEN PEOPLE SHOW UP."
+      ],
+      "accentLine": 1,
+      "intro": "A lot of what I've learned came from organising with students and volunteers in Pokhara. These are the groups and events I've led.",
+      "cta": {
+        "label": "See all community work",
+        "href": "/community"
+      },
+      "image": {
+        "path": "/images/home/community-band.webp",
+        "alt": "Large group photo of attendees at an AI Community in Nepal gathering in a hall in Pokhara"
+      }
+    },
+    {
+      "key": "home.testimonials",
+      "note": "Home: testimonials",
+      "eyebrow": "In their words",
+      "heading": [
+        "WHAT PEOPLE",
+        "SAY."
+      ],
+      "intro": "From the partners, clients and teammates I have worked with in Pokhara."
+    },
+    {
+      "key": "home.zenoxFeature",
+      "note": "Home: Zenox Academy feature",
+      "eyebrow": "What I'm building",
+      "heading": [
+        "ZENOX",
+        "ACADEMY."
+      ],
+      "intro": "Zenox Academy is the cohort-based IT training school I founded in Pokhara. Small, mentor-led groups learn by building real projects, online and in person.",
+      "body": "Current cohorts include DevOps and CloudOps (starts 22 December 2026) and the AI/ML Micro Degree (starts 12 January 2027).",
+      "cta": {
+        "label": "Explore Zenox Academy",
+        "href": "https://zenoxacademy.com"
+      },
+      "secondary": {
+        "label": "Why I started it",
+        "href": "/about#zenox"
+      },
+      "image": {
+        "path": "/images/home/zenox-feature.webp",
+        "alt": "Prashant teaching in a classroom, explaining a cloud computing diagram projected on a whiteboard"
+      }
+    },
+    {
+      "key": "home.latestPosts",
+      "note": "Home: latest blog posts",
+      "eyebrow": "Blog",
+      "heading": [
+        "LATEST",
+        "NOTES."
+      ],
+      "cta": {
+        "label": "All posts",
+        "href": "/blog"
+      }
+    },
+    {
+      "key": "site.footerCta",
+      "note": "Every page: footer call to action",
+      "heading": [
+        "LET'S BUILD SOMETHING."
+      ],
+      "intro": "Organising an event, starting a programme, or need a project manager? Send me a message.",
+      "cta": {
+        "label": "Get in touch",
+        "href": "/contact"
+      }
+    },
+    {
+      "key": "site.notFound",
+      "note": "404 page",
+      "eyebrow": "Page not found",
+      "heading": [
+        "LOST",
+        "IN POKHARA?"
+      ],
+      "accentLine": 1,
+      "intro": "This page doesn't exist. Let's get you back.",
+      "cta": {
+        "label": "Go home",
+        "href": "/"
+      }
+    },
+    {
+      "key": "work.hero",
+      "note": "Work: page heading",
+      "eyebrow": "Work",
+      "heading": [
+        "I MAKE THINGS",
+        "HAPPEN."
+      ],
+      "accentLine": 1,
+      "intro": "The places where I do my work, and exactly what I do there."
+    },
+    {
+      "key": "work.ventures",
+      "note": "Work: heading above the current ventures",
+      "eyebrow": "Now",
+      "heading": [
+        "WHERE I",
+        "WORK TODAY."
+      ]
+    },
+    {
+      "key": "work.earlierRoles",
+      "note": "Work: earlier roles heading",
+      "eyebrow": "Earlier roles",
+      "heading": [
+        "WHERE I",
+        "LEARNED IT."
+      ]
+    },
+    {
+      "key": "work.cta",
+      "note": "Work: closing call to action",
+      "heading": [
+        "NEED A PROJECT MANAGER?"
+      ],
+      "intro": "Client projects, internal tools or a programme that needs running. Let's talk about it.",
+      "cta": {
+        "label": "Get in touch",
+        "href": "/contact"
+      }
+    },
+    {
+      "key": "community.hero",
+      "note": "Community: page heading and photo",
+      "eyebrow": "Community",
+      "heading": [
+        "COMMUNITY",
+        "FIRST."
+      ],
+      "accentLine": 1,
+      "intro": "I've spent years organising with students and volunteers in Pokhara. These are the groups I've led and the events I've helped run.",
+      "image": {
+        "path": "/images/community/hero.webp",
+        "alt": "Guests and organisers lined up on stage at an AI Community in Nepal event",
+        "position": "50% 40%"
+      }
+    },
+    {
+      "key": "community.currentRoles",
+      "note": "Community: current roles heading",
+      "eyebrow": "Current",
+      "heading": [
+        "WHERE I",
+        "SHOW UP NOW."
+      ]
+    },
+    {
+      "key": "community.pastRoles",
+      "note": "Community: past roles heading",
+      "eyebrow": "Past",
+      "heading": [
+        "GROUPS",
+        "I'VE LED."
+      ]
+    },
+    {
+      "key": "community.events",
+      "note": "Community: events heading",
+      "eyebrow": "Events I organised",
+      "heading": [
+        "RUNNING",
+        "THE ROOM."
+      ]
+    },
+    {
+      "key": "community.cta",
+      "note": "Community: closing call to action",
+      "heading": [
+        "RUNNING AN EVENT OR COMMUNITY?"
+      ],
+      "intro": "Let's talk about how to make it happen.",
+      "cta": {
+        "label": "Get in touch",
+        "href": "/contact"
+      }
+    },
+    {
+      "key": "about.hero",
+      "note": "About: page heading",
+      "eyebrow": "About",
+      "heading": [
+        "HI, I'M",
+        "PRASHANT."
+      ],
+      "accentLine": 1,
+      "intro": "Project manager, founder and community organiser from Pokhara."
+    },
+    {
+      "key": "about.timeline",
+      "note": "About: timeline heading",
+      "eyebrow": "Timeline",
+      "heading": [
+        "YEAR",
+        "BY YEAR."
+      ]
+    },
+    {
+      "key": "about.howIWork",
+      "note": "About: how I work heading",
+      "eyebrow": "How I work",
+      "heading": [
+        "THREE",
+        "SIMPLE RULES."
+      ]
+    },
+    {
+      "key": "about.education",
+      "note": "About: education label (details are under Core > Education)",
+      "eyebrow": "Education"
+    },
+    {
+      "key": "about.skills",
+      "note": "About: skills label (groups are under Core > Skill groups)",
+      "eyebrow": "Skills and tools"
+    },
+    {
+      "key": "about.bios",
+      "note": "About: short bios heading",
+      "eyebrow": "Short bios",
+      "intro": "For event listings and press. Copy the length you need."
+    },
+    {
+      "key": "about.cta",
+      "note": "About: closing call to action",
+      "heading": [
+        "WANT TO WORK TOGETHER?"
+      ],
+      "intro": "Events, programmes, projects or mentoring. Tell me what you're planning.",
+      "cta": {
+        "label": "Get in touch",
+        "href": "/contact"
+      }
+    },
+    {
+      "key": "blog.hero",
+      "note": "Blog: page heading",
+      "eyebrow": "Blog",
+      "heading": [
+        "NOTES ON",
+        "RUNNING THINGS."
+      ],
+      "accentLine": 1,
+      "intro": "Short notes on running programmes, events and teams in Pokhara."
+    },
+    {
+      "key": "blog.empty",
+      "note": "Blog: shown when no post is published",
+      "heading": [
+        "Nothing published yet."
+      ],
+      "intro": "The first posts are being written. In the meantime, the work and community pages cover what I am up to.",
+      "cta": {
+        "label": "See the work",
+        "href": "/work"
+      }
+    },
+    {
+      "key": "blog.postFooter",
+      "note": "Blog post: links under each post",
+      "eyebrow": "More posts",
+      "cta": {
+        "label": "All posts",
+        "href": "/blog"
+      },
+      "secondary": {
+        "label": "More about me",
+        "href": "/about"
+      }
+    },
+    {
+      "key": "blog.cta",
+      "note": "Blog: closing call to action",
+      "heading": [
+        "HAVE A TOPIC IN MIND?"
+      ],
+      "intro": "If there is something about running programmes, events or teams you would like me to write about, send it over.",
+      "cta": {
+        "label": "Get in touch",
+        "href": "/contact"
+      }
+    },
+    {
+      "key": "contact.hero",
+      "note": "Contact: page heading",
+      "eyebrow": "Contact",
+      "heading": [
+        "SAY",
+        "NAMASTE."
+      ],
+      "accentLine": 1,
+      "intro": "Whether you're planning an event, starting a programme, looking for a project manager, or just want advice on getting into tech, I'd like to hear from you."
+    },
+    {
+      "key": "contact.direct",
+      "note": "Contact: direct contact column",
+      "heading": [
+        "Direct"
+      ],
+      "intro": "Prefer to reach out directly?"
+    },
+    {
+      "key": "contact.formUnavailable",
+      "note": "Contact: shown instead of the form when it is switched off",
+      "heading": [
+        "Message me directly"
+      ],
+      "intro": "The contact form is being set up. In the meantime, the quickest way to reach me is LinkedIn."
+    },
+    {
+      "key": "privacy.hero",
+      "note": "Privacy: page heading and last-updated date",
+      "eyebrow": "Privacy",
+      "heading": [
+        "PRIVACY",
+        "POLICY."
+      ],
+      "intro": "This is the personal website of Prashant Adhikari, Pokhara, Nepal. It collects very little. This page explains what, why, and how to ask about it.",
+      "body": "14 December 2026"
+    }
+  ],
+  "stats": [
+    {
+      "value": "150+",
+      "label": "events organised and planned"
+    },
+    {
+      "value": "8,000+",
+      "label": "students mentored, directly or through dedicated programmes"
+    },
+    {
+      "value": "20+",
+      "label": "projects shipped as Technical Project Manager"
+    },
+    {
+      "value": "50+",
+      "label": "job and internship placements created in Pokhara"
+    }
+  ],
+  "featureCards": [
+    {
+      "category": "Founder and CEO · Since August 2026",
+      "title": "Teaching tech by building it.",
+      "body": "Zenox Academy, the cohort-based school I founded in Pokhara. Small mentor-led groups, real projects.",
+      "primary": {
+        "label": "My role",
+        "href": "/work#zenox"
+      },
+      "secondary": {
+        "label": "Visit Zenox Academy",
+        "href": "https://zenoxacademy.com"
+      },
+      "image": {
+        "path": "/images/home/card-zenox.webp",
+        "alt": "Prashant teaching a class, standing beside a projected cloud architecture diagram with students at desks"
+      }
+    },
+    {
+      "category": "Technical Project Manager · Since December 2025",
+      "title": "Shipping client projects.",
+      "body": "Technical Project Manager at Diorite Innovation. 20+ projects shipped with a team of 10 to 15 people.",
+      "primary": {
+        "label": "See the work",
+        "href": "/work#diorite"
+      },
+      "secondary": null,
+      "image": {
+        "path": "/images/home/card-diorite.webp",
+        "alt": "Portrait of Prashant Adhikari in a blue checked blazer and white shirt"
+      }
+    },
+    {
+      "category": "Founder and Community Lead · AI Community in Nepal",
+      "title": "Growing the people around tech.",
+      "body": "Founder of AI Community in Nepal, adviser to NIC student ambassadors, and organiser of hackathons and 150+ events.",
+      "primary": {
+        "label": "My community work",
+        "href": "/community"
+      },
+      "secondary": {
+        "label": "See events",
+        "href": "/community#events"
+      },
+      "image": {
+        "path": "/images/home/card-community.webp",
+        "alt": "Prashant speaking into a microphone on stage at a Leo District Council meeting"
+      }
+    }
+  ],
+  "programmes": [
+    {
+      "figure": "1st",
+      "figureLabel": "in Nepal",
+      "name": "AI/ML Micro Degree Program",
+      "role": "Program Lead",
+      "line": "Nepal's first university-certified AI/ML Micro Degree. Initiated by Code For Change Pokhara while I was Project Lead, in collaboration with AI Community in Nepal (AICN), supported by NIC ICT Lab Pokhara and Gandaki University.",
+      "href": "/work#aiml",
+      "featured": true
+    },
+    {
+      "figure": "150+",
+      "figureLabel": "events",
+      "name": "Events and workshops",
+      "role": "Event Manager and Organiser",
+      "line": "150+ programmes organised and planned: panel discussions, workshops, hackathons and social initiatives. 8,000+ students mentored, directly or through programmes built for them.",
+      "href": "/community#events",
+      "featured": false
+    },
+    {
+      "figure": "20+",
+      "figureLabel": "projects",
+      "name": "Client and in-house projects",
+      "role": "Technical Project Manager, Diorite Innovation",
+      "line": "20+ projects shipped with a team of 10 to 15 people, with 75% cost savings through Agile planning and delivery.",
+      "href": "/work#diorite",
+      "featured": false
+    },
+    {
+      "figure": "50+",
+      "figureLabel": "placements",
+      "name": "Jobs and internships",
+      "role": "Community",
+      "line": "Job and internship placement opportunities created for 50+ people from the community in the Pokhara market.",
+      "href": "/community",
+      "featured": false
+    },
+    {
+      "figure": "1,500+",
+      "figureLabel": "people",
+      "name": "Pokhara Grandest Hackathon",
+      "role": "Regional Lead Organizer",
+      "line": "A 3-day regional hackathon and project showcase: planning, operations, volunteers, partnerships, judging and the showcase itself.",
+      "href": "/community#events",
+      "featured": false
+    },
+    {
+      "figure": "500+",
+      "figureLabel": "students",
+      "name": "Mission Abhiyan",
+      "role": "President, Leo Club of Pokhara Abhiyan",
+      "line": "Workshops on cybersecurity, oral hygiene and career awareness, taken into schools across Pokhara.",
+      "href": "/community#past",
+      "featured": false
+    },
+    {
+      "figure": "150+",
+      "figureLabel": "members",
+      "name": "Code For Change Pokhara",
+      "role": "Project Lead",
+      "line": "A chapter of members and college representatives running campaigns, events and workshops under the theme Ignite Bold Innovation.",
+      "href": "/community#code-for-change",
+      "featured": false
+    },
+    {
+      "figure": "2",
+      "figureLabel": "cohorts",
+      "name": "Zenox Academy cohorts",
+      "role": "Founder and CEO",
+      "line": "DevOps and CloudOps, and the AI/ML Micro Degree, opening in December 2026 and January 2027.",
+      "href": "/work#zenox",
+      "featured": false
+    }
+  ],
+  "pillars": [
+    {
+      "group": "community",
+      "title": "Hackathons.",
+      "body": "Regional Lead Organizer of the Pokhara Grandest Hackathon, a 3-day hackathon and project showcase. Organizer of CodeFest 2025 and CodeFest 2026, national-level hackathons, and Execution Lead on the 2026 Central Execution Committee."
+    },
+    {
+      "group": "community",
+      "title": "Communities.",
+      "body": "Founder and Community Lead at AI Community in Nepal. Project Lead of Code For Change Pokhara (2025) and LA GRANDEE TechTalk (2024 to 2025)."
+    },
+    {
+      "group": "community",
+      "title": "Schools and service.",
+      "body": "As President of the Leo Club of Pokhara Abhiyan, I directed Mission Abhiyan, workshops for students across multiple schools."
+    },
+    {
+      "group": "how_i_work",
+      "title": "Plan out loud.",
+      "body": "Everyone should know what we're building, who owns what, and when it's due."
+    },
+    {
+      "group": "how_i_work",
+      "title": "Keep it small.",
+      "body": "Small teams and small cohorts move faster and learn more."
+    },
+    {
+      "group": "how_i_work",
+      "title": "Show the work.",
+      "body": "Projects, not promises."
+    }
+  ],
+  "organisations": [
+    {
+      "name": "Zenox Academy",
+      "role": "Founder and CEO",
+      "dates": "2026 to present",
+      "kind": "Founded",
+      "href": "https://zenoxacademy.com",
+      "inFooter": true
+    },
+    {
+      "name": "AI Community in Nepal",
+      "role": "Founder and Community Lead",
+      "dates": "2025 to present",
+      "kind": "Founded",
+      "href": "https://aicommunitynepal.org",
+      "inFooter": true
+    },
+    {
+      "name": "Diorite Innovation",
+      "role": "Technical Project Manager",
+      "dates": "2025 to present",
+      "kind": "Work",
+      "href": "https://dioriteinnovation.com",
+      "inFooter": true
+    },
+    {
+      "name": "National Innovation Center",
+      "role": "Program Advisor, Student Ambassadors Program",
+      "dates": "2025 to present",
+      "kind": "Community",
+      "href": "https://nicnepal.org/",
+      "inFooter": false
+    },
+    {
+      "name": "Code For Change Pokhara",
+      "role": "Project Lead",
+      "dates": "2025",
+      "kind": "Community",
+      "href": "https://codeforchangenepal.com/",
+      "inFooter": false
+    },
+    {
+      "name": "LA GRANDEE TechTalk",
+      "role": "Project Lead",
+      "dates": "2024 to 2025",
+      "kind": "Community",
+      "href": "https://lagrandee.edu.np",
+      "inFooter": false
+    },
+    {
+      "name": "Leo Club of Pokhara Abhiyan",
+      "role": "President",
+      "dates": "2024 to 2025",
+      "kind": "Community",
+      "href": "https://www.facebook.com/share/p/1LKLgLMK5Y/",
+      "inFooter": false
+    },
+    {
+      "name": "Leo District Council 325I Nepal",
+      "role": "Public Relations Officer",
+      "dates": "",
+      "kind": "Community",
+      "href": "https://ldc325inepal.org/",
+      "inFooter": false
+    },
+    {
+      "name": "Brandbuilders Pvt. Ltd",
+      "role": "Technical Project Manager",
+      "dates": "2024 to 2025",
+      "kind": "Work",
+      "href": "https://brandbuilder.com.np/prashant-adhikari/",
+      "inFooter": false
+    },
+    {
+      "name": "XAV Technology",
+      "role": "Python Trainer and Mentor",
+      "dates": "2025",
+      "kind": "Work",
+      "href": "https://xavtechnology.com.np/",
+      "inFooter": false
+    },
+    {
+      "name": "Gautam Software Developers",
+      "role": "Project Lead",
+      "dates": "2024 to 2025",
+      "kind": "Work",
+      "href": "",
+      "inFooter": false
+    },
+    {
+      "name": "Rapid Khabar",
+      "role": "Manager",
+      "dates": "2019 to 2021",
+      "kind": "Work",
+      "href": "",
+      "inFooter": false
+    },
+    {
+      "name": "Pokhara University",
+      "role": "Bachelor of Computer Application, Dean's List",
+      "dates": "2021 to 2025",
+      "kind": "Education",
+      "href": "https://pu.edu.np/",
+      "inFooter": false
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Prashant is the person we call when a programme needs to actually happen. He brought the AI/ML Micro Degree to our lab with a clear plan, kept every partner informed, and the students got a course that was run properly from the first session to the last.",
+      "name": "Indra Bahadur Oli",
+      "role": "Technical Manager",
+      "organisation": "NIC ICT Lab Pokhara"
+    },
+    {
+      "quote": "I came in with a rough idea and a tight budget. Prashant turned it into a scoped plan, told me honestly what would and would not fit, and delivered on the dates he gave me. I always knew where the project stood.",
+      "name": "Ramesh Magar",
+      "role": "Client",
+      "organisation": ""
+    },
+    {
+      "quote": "Working under Prashant taught me how to run my own work. He sets clear priorities, trusts you with real responsibility, and makes time to review the details with you. I grew more in that year than in any role before it.",
+      "name": "Akriti Dhakal",
+      "role": "Marketing Lead",
+      "organisation": ""
+    }
+  ],
+  "roles": [
+    {
+      "section": "venture",
+      "order": 0,
+      "anchor": "zenox",
+      "organisation": "Zenox Academy",
+      "role": "Founder and CEO",
+      "dates": "August 2026 to present",
+      "about": "A project-based engineering school in Pokhara with online and in-person cohorts, small mentor-led batches, and classes mainly in Nepali with technical terms in English.",
+      "points": [
+        "Founded the school.",
+        "Lead the design of courses, cohort structures and the project-based curriculum.",
+        "Oversee business strategy, programme planning, operations, and coordination with instructors and learners."
+      ],
+      "link": {
+        "label": "zenoxacademy.com",
+        "href": "https://zenoxacademy.com"
+      },
+      "image": {
+        "path": "/images/work/zenox-class.webp",
+        "alt": "Prashant teaching a class in front of a projected cloud architecture diagram"
+      }
+    },
+    {
+      "section": "venture",
+      "order": 1,
+      "anchor": "diorite",
+      "organisation": "Diorite Innovation",
+      "role": "Technical Project Manager",
+      "dates": "December 2025 to present",
+      "about": "A systems engineering studio in Newroad, Pokhara that designs, builds and maintains software systems.",
+      "points": [
+        "Manage in-house and client projects with Agile methods: 20+ projects shipped, with 75% cost savings.",
+        "Lead a team of 10 to 15 people on task allocation, sprint planning and priorities.",
+        "Run client meetings to gather requirements and report progress.",
+        "Use Notion, Figma and Discord for planning, documentation and team communication."
+      ],
+      "link": {
+        "label": "dioriteinnovation.com",
+        "href": "https://dioriteinnovation.com"
+      },
+      "image": null
+    },
+    {
+      "section": "venture",
+      "order": 2,
+      "anchor": "aiml",
+      "organisation": "AI/ML Micro Degree Program",
+      "role": "Program Lead",
+      "dates": "",
+      "about": "Nepal's first university-certified AI/ML Micro Degree, initiated by Code For Change Pokhara while I was Project Lead, in collaboration with AI Community in Nepal (AICN), supported by NIC ICT Lab Pokhara and Gandaki University.",
+      "points": [
+        "Managed participant onboarding, training schedules, mentors and certification processes.",
+        "Coordinated between academic institutions and training teams."
+      ],
+      "link": null,
+      "image": {
+        "path": "/images/work/aiml-micro-degree.webp",
+        "alt": "Poster for the AI/ML Micro Degree by Code For Change Pokhara: five months, university certified, internship and job opportunities"
+      }
+    },
+    {
+      "section": "earlier",
+      "order": 0,
+      "anchor": "",
+      "organisation": "Brandbuilders Pvt. Ltd",
+      "role": "Technical Project Manager",
+      "dates": "October 2024 to November 2025",
+      "about": "",
+      "points": [
+        "Managed an in-house automation project to improve internal workflows, using Notion, Excel and Figma for tracking and sprints."
+      ],
+      "link": {
+        "label": "brandbuilder.com.np",
+        "href": "https://brandbuilder.com.np/prashant-adhikari/"
+      },
+      "image": null
+    },
+    {
+      "section": "earlier",
+      "order": 1,
+      "anchor": "",
+      "organisation": "XAV Technology",
+      "role": "Python Trainer and Mentor",
+      "dates": "February 2025 to August 2025",
+      "about": "",
+      "points": [
+        "Trained beginner and intermediate learners in Python, OOP and project-based learning.",
+        "Guided 20+ students building real applications."
+      ],
+      "link": {
+        "label": "xavtechnology.com.np",
+        "href": "https://xavtechnology.com.np/"
+      },
+      "image": null
+    },
+    {
+      "section": "earlier",
+      "order": 2,
+      "anchor": "",
+      "organisation": "Gautam Software Developers",
+      "role": "Project Lead",
+      "dates": "October 2024 to January 2025",
+      "about": "",
+      "points": [
+        "Led a team of 5 developers to deliver a TMIS project in VB.NET."
+      ],
+      "link": null,
+      "image": null
+    },
+    {
+      "section": "earlier",
+      "order": 3,
+      "anchor": "",
+      "organisation": "Rapid Khabar",
+      "role": "Manager",
+      "dates": "May 2019 to August 2021",
+      "about": "",
+      "points": [
+        "Managed channel operations for a YouTube-based news platform."
+      ],
+      "link": null,
+      "image": null
+    },
+    {
+      "section": "community_current",
+      "order": 0,
+      "anchor": "aicn",
+      "organisation": "AI Community in Nepal (AICN)",
+      "role": "Founder and Community Lead",
+      "dates": "November 2025 to present",
+      "about": "AICN describes itself as an AI community for research, collaboration and product building, with free, community-run membership.",
+      "points": [
+        "Founded the community in November 2025.",
+        "Lead community initiatives for an AI-focused organisation working across product, research and community development."
+      ],
+      "link": {
+        "label": "aicommunitynepal.org",
+        "href": "https://aicommunitynepal.org"
+      },
+      "image": null
+    },
+    {
+      "section": "community_current",
+      "order": 1,
+      "anchor": "nic",
+      "organisation": "National Innovation Center, Student Ambassadors Program",
+      "role": "Program Advisor",
+      "dates": "August 2025 to present",
+      "about": "",
+      "points": [
+        "Guide and mentor student ambassadors in planning and running events."
+      ],
+      "link": {
+        "label": "nicnepal.org",
+        "href": "https://nicnepal.org/"
+      },
+      "image": null
+    },
+    {
+      "section": "community_past",
+      "order": 0,
+      "anchor": "code-for-change",
+      "organisation": "Code For Change Pokhara",
+      "role": "Project Lead",
+      "dates": "January 2025 to December 2025",
+      "about": "",
+      "points": [
+        "Led a community of 150+ members and college representatives.",
+        "Drove the chapter's \"Ignite Bold Innovation\" theme through campaigns, events and workshops.",
+        "Mentored student leaders across colleges.",
+        "Initiated the AI/ML Micro Degree Program, Nepal's first university-certified AI/ML Micro Degree, with AI Community in Nepal, NIC ICT Lab Pokhara and Gandaki University."
+      ],
+      "link": {
+        "label": "codeforchangenepal.com",
+        "href": "https://codeforchangenepal.com/"
+      },
+      "image": null
+    },
+    {
+      "section": "community_past",
+      "order": 1,
+      "anchor": "",
+      "organisation": "LA GRANDEE TechTalk",
+      "role": "Project Lead",
+      "dates": "April 2024 to December 2025",
+      "about": "",
+      "points": [
+        "Ran an IT community organising tech events and discussions connecting students with industry professionals."
+      ],
+      "link": {
+        "label": "lagrandee.edu.np",
+        "href": "https://lagrandee.edu.np"
+      },
+      "image": null
+    },
+    {
+      "section": "community_past",
+      "order": 2,
+      "anchor": "",
+      "organisation": "Leo Club of Pokhara Abhiyan",
+      "role": "President",
+      "dates": "July 2024 to June 2025",
+      "about": "",
+      "points": [
+        "Directed Mission Abhiyan across multiple schools, reaching 500+ students with workshops on cybersecurity, oral hygiene and career awareness."
+      ],
+      "link": {
+        "label": "Leo Club of Pokhara Abhiyan on Facebook",
+        "href": "https://www.facebook.com/share/p/1LKLgLMK5Y/"
+      },
+      "image": null
+    },
+    {
+      "section": "community_past",
+      "order": 3,
+      "anchor": "leo-district",
+      "organisation": "Leo District Council 325I Nepal",
+      "role": "Public Relations Officer",
+      "dates": "",
+      "about": "",
+      "points": [
+        "Public relations for the Leo district council covering Nepal."
+      ],
+      "link": {
+        "label": "ldc325inepal.org",
+        "href": "https://ldc325inepal.org/"
+      },
+      "image": null
+    }
+  ],
+  "events": [
+    {
+      "name": "CodeFest 2026",
+      "role": "Organizer, Execution Lead, Central Execution Committee",
+      "description": "The 2026 edition of the national-level hackathon in Nepal. Organizer and Execution Lead on the Central Execution Committee, leading how the event was carried out.",
+      "date": "",
+      "location": "",
+      "image": null
+    },
+    {
+      "name": "Pokhara Grandest Hackathon",
+      "role": "Regional Lead Organizer",
+      "description": "3-day regional hackathon and project showcase with 1,500+ audience and participants. Led planning, operations, volunteers, scheduling, partnerships, challenges, judging and showcase sessions.",
+      "date": "",
+      "location": "",
+      "image": {
+        "path": "/images/community/codefest-2024.webp",
+        "alt": "Collage from CodeFest 2024 by Code For Change Pokhara: a team at their laptops and participants on stage"
+      }
+    },
+    {
+      "name": "CodeFest 2025",
+      "role": "Organizer",
+      "description": "A national-level hackathon in Nepal. Coordinated participants, mentors and partners; oversaw logistics, registration, team coordination and event flow.",
+      "date": "",
+      "location": "",
+      "image": null
+    },
+    {
+      "name": "Community events and workshops",
+      "role": "Event Manager",
+      "description": "Planned 150+ programmes including panel discussions, workshops and social initiatives such as tree plantation campaigns and leadership workshops. Trained and mentored 8,000+ participants.",
+      "date": "",
+      "location": "",
+      "image": null
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2019",
+      "beats": [
+        "Joins Rapid Khabar as Manager"
+      ]
+    },
+    {
+      "year": "2021",
+      "beats": [
+        "Starts BCA at Pokhara University"
+      ]
+    },
+    {
+      "year": "2024",
+      "beats": [
+        "Leads LA GRANDEE TechTalk",
+        "Becomes President of the Leo Club of Pokhara Abhiyan",
+        "Project Lead at Gautam Software Developers",
+        "Joins Brandbuilders as Technical Project Manager"
+      ]
+    },
+    {
+      "year": "2025",
+      "beats": [
+        "Leads Code For Change Pokhara",
+        "Python Trainer at XAV Technology",
+        "Program Advisor, NIC Student Ambassadors Program (August)",
+        "Founds AI Community in Nepal, Community Lead (November)",
+        "Graduates BCA, Dean's List (November)",
+        "Joins Diorite Innovation as Technical Project Manager (December)"
+      ]
+    },
+    {
+      "year": "2026",
+      "beats": [
+        "Founds Zenox Academy (August)",
+        "Opens the first Zenox cohorts: DevOps and CloudOps, AI/ML Micro Degree",
+        "Technical Project Manager at Diorite Innovation",
+        "Founder and Community Lead, AI Community in Nepal"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "anchor": "",
+      "eyebrow": "2019 to 2021",
+      "title": "Learning to run things early",
+      "paragraphs": [
+        "My first job was managing the operations of Rapid Khabar, a YouTube-based news channel. Daily output, deadlines and a team that depended on a plan. That job taught me something I still use every day: work only counts if it is clear and it arrives on time."
+      ],
+      "image": {
+        "path": "/images/about/chapter-early.webp",
+        "alt": "Portrait of Prashant Adhikari in a blue checked blazer"
+      }
+    },
+    {
+      "anchor": "",
+      "eyebrow": "2021 to 2025",
+      "title": "Learning to organise",
+      "paragraphs": [
+        "In 2021 I started my Bachelor of Computer Application at Pokhara University. Somewhere between classes, I kept ending up in the room where events were being planned. I led LA GRANDEE TechTalk, a student IT community that brought students and industry people together. I became President of the Leo Club of Pokhara Abhiyan, where our team took workshops on cybersecurity, oral hygiene and career awareness into schools. Then I led the Pokhara chapter of Code For Change, working with more than 150 members and college representatives.",
+        "Alongside that, I learned to run real projects. I led a team of five developers on a TMIS project in VB.NET. I managed an internal automation project at Brandbuilders. I taught Python to beginner and intermediate learners at XAV Technology and guided more than 20 of them through building real applications."
+      ],
+      "image": {
+        "path": "/images/about/chapter-organising.webp",
+        "alt": "Prashant receiving an award on stage with fellow Leo members at a district council meeting"
+      }
+    },
+    {
+      "anchor": "zenox",
+      "eyebrow": "2025 onward",
+      "title": "Founding things",
+      "paragraphs": [
+        "In November 2025, as I finished my degree, I founded AI Community in Nepal, a community for AI research, collaboration and product building, and I still lead it. A month later I joined Diorite Innovation as Technical Project Manager, running in-house and client projects with a team of 10 to 15 people.",
+        "In August 2026 I founded Zenox Academy, a cohort-based technology school in Pokhara where learners build projects instead of collecting certificates. I design the courses and cohorts and run the day-to-day.",
+        "What ties all of this together is simple. I like getting the right people in a room, agreeing on a plan, and making sure it happens."
+      ],
+      "image": {
+        "path": "/images/about/chapter-founding.webp",
+        "alt": "Group photo of attendees at an AI Community in Nepal gathering"
+      }
+    }
+  ],
+  "bios": [
+    {
+      "label": "Short, about 50 words",
+      "text": "Prashant Adhikari is a Technical Project Manager and community organiser based in Pokhara, Nepal. He is the founder and CEO of Zenox Academy, a Technical Project Manager at Diorite Innovation, and founder and Community Lead of AI Community in Nepal. He holds a Bachelor of Computer Application from Pokhara University."
+    },
+    {
+      "label": "Medium, about 120 words",
+      "text": "Prashant Adhikari is a Technical Project Manager and community organiser from Pokhara, Nepal. He founded Zenox Academy in August 2026, a cohort-based technology school offering hands-on, project-based programmes online and in person. He also works as a Technical Project Manager at Diorite Innovation, where he leads a team of 10 to 15 people across in-house and client projects, and is the founder and Community Lead of AI Community in Nepal.\n\nBefore this, he led the Pokhara chapter of Code For Change, the student community LA GRANDEE TechTalk, and the Leo Club of Pokhara Abhiyan. He has organised regional and national hackathons and taught Python to beginner and intermediate learners. He graduated in Computer Application from Pokhara University on the Dean's List."
+    },
+    {
+      "label": "Long, about 250 words",
+      "text": "Prashant Adhikari is a Technical Project Manager, educator and community organiser based in Pokhara, Nepal.\n\nHe began his career in 2019 as Manager at Rapid Khabar, a YouTube-based news platform, where he ran channel operations. He went on to study for a Bachelor of Computer Application at Pokhara University, graduating in 2025 with a GPA of 3.83 out of 4.00 and a place on the Dean's List.\n\nDuring his studies he moved into project and team leadership. He led a five-person development team on a TMIS project at Gautam Software Developers, managed an internal workflow automation project as Technical Project Manager at Brandbuilders, and trained Python learners as a trainer and mentor at XAV Technology.\n\nIn November 2025 he founded AI Community in Nepal, where he serves as Community Lead, and in December 2025 he joined Diorite Innovation as Technical Project Manager, managing in-house and client-facing projects with Agile methods. In August 2026 he founded Zenox Academy, a cohort-based technology school in Pokhara where learners build real projects with mentors. He leads its course design, cohort structure, planning and operations.\n\nPrashant has spent years building Pokhara's student tech community. He led Code For Change Pokhara, LA GRANDEE TechTalk and the Leo Club of Pokhara Abhiyan, organised the Pokhara Grandest Hackathon and CodeFest 2025, served as Organizer and Execution Lead on the Central Execution Committee of CodeFest 2026, and advises the National Innovation Center's Student Ambassadors Program.\n\nHe works in Nepali, English and Hindi."
+    }
+  ],
+  "privacy": [
+    {
+      "anchor": "contact-form",
+      "title": "Contact form",
+      "paragraphs": [
+        "When you send a message through the contact form, the name, email address, organisation, topic and message you type are sent to me so I can reply: they are saved in this site's private admin, which only I can sign in to, and may also be emailed to me. Email delivery uses Resend, an email service, which processes the message only to deliver it. Nothing is shared or sold.",
+        "The form includes spam protection: a hidden field that only automated scripts fill in, a check on how quickly the form was submitted, and a limit on the number of submissions from one network address in a short period. Your network address is used for that limit only, held in memory for at most 15 minutes, and not written anywhere.",
+        "When Cloudflare Turnstile is switched on, the form also runs Cloudflare's privacy-focused bot check, which does not set advertising cookies. Cloudflare's own privacy policy applies to that check.",
+        "Messages stay in the admin and my inbox for as long as I need them to reply and follow up. Ask and I will delete yours from both."
+      ]
+    },
+    {
+      "anchor": "analytics",
+      "title": "Analytics",
+      "paragraphs": [
+        "This site can use Google Analytics 4 to understand which pages are read, roughly where visitors come from, and which contact links are used. It is off until you choose Accept in the banner at the bottom of the page. If you choose Decline, or make no choice, no Google Analytics script is loaded and no analytics cookie is set.",
+        "When it is on, Google Analytics records pages viewed, approximate location, device type and clicks on contact and social links such as email, LinkedIn, GitHub, Medium, Instagram and Facebook. It never receives what you type into the contact form. Google Analytics 4 does not log or store IP addresses. Advertising features and Google signals are not used.",
+        "You can change your choice at any time with Cookie settings at the bottom of every page."
+      ]
+    },
+    {
+      "anchor": "cookies",
+      "title": "Cookies and local storage",
+      "paragraphs": [
+        "The site itself sets no cookies. Your analytics choice is remembered in your browser's local storage under the name pa-analytics-consent, so the banner does not reappear on every page.",
+        "Only if you accept analytics, Google Analytics sets its cookies (_ga and _ga_ followed by an ID) to tell returning visits apart. They expire after up to two years. Clearing your browser data removes them."
+      ]
+    },
+    {
+      "anchor": "external-links",
+      "title": "External links",
+      "paragraphs": [
+        "Links to Zenox Academy, Diorite Innovation, AI Community in Nepal, LinkedIn, GitHub, Medium, Instagram and Facebook lead to sites with their own privacy policies."
+      ]
+    },
+    {
+      "anchor": "questions",
+      "title": "Questions",
+      "paragraphs": [
+        "To ask what has been collected, or to have a message you sent deleted from my inbox, contact me through the contact page or LinkedIn."
+      ]
+    }
+  ],
+  "education": {
+    "institution": "Pokhara University",
+    "degree": "Bachelor of Computer Application",
+    "dates": "March 2021 to November 2025",
+    "result": "GPA 3.83 / 4.00, Dean's List"
+  },
+  "skills": [
+    {
+      "name": "Project management",
+      "items": [
+        "Agile",
+        "Waterfall",
+        "Jira",
+        "Notion",
+        "MS Excel (Gantt and timelines)",
+        "Requirement analysis"
+      ]
+    },
+    {
+      "name": "Collaboration",
+      "items": [
+        "Figma",
+        "Discord"
+      ]
+    },
+    {
+      "name": "Working with people",
+      "items": [
+        "Leadership",
+        "Communication",
+        "Team collaboration",
+        "Stakeholder management",
+        "Documentation",
+        "Workflow management",
+        "Event management",
+        "Outreach and public relations"
+      ]
+    },
+    {
+      "name": "Languages",
+      "items": [
+        "Nepali",
+        "English",
+        "Hindi"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "slug": "in-trying-to-lead-i-learned-to-be-led",
+      "title": "In Trying to Lead, I Learned to Be Led by Community",
+      "excerpt": "A personal journey through student clubs, leadership, failures and community: from an introvert to an accidental leader learning to lead and to be led.",
+      "date": "2025-06-01",
+      "updated": "2026-11-02",
+      "category": "Personal Stories",
+      "tags": [
+        "Leadership",
+        "Personal Growth",
+        "Community Building",
+        "Student Leadership",
+        "Volunteering",
+        "My Journey"
+      ],
+      "draft": false,
+      "cover": {
+        "path": "/images/blog/in-trying-to-lead-cover.webp",
+        "alt": "Cover graphic reading: I thought I was building a community. Turns out, it was building me."
+      },
+      "origin": {
+        "publication": "CFC Pokhara's Periodical",
+        "organisation": "Code for Change Pokhara",
+        "note": "Written while I was Project Lead of Code for Change Pokhara (2024 to 2025) and a student at LA GRANDEE International College. First published in CFC Pokhara's Periodical on 1 June 2025, lightly edited for this site."
+      },
+      "body": "_By: That One Guy Who Can't Say No to Leadership Roles. Also: That One Guy Who Forgets He's a Full-Time Student Too._\n\n## The beginning of my slightly chaotic journey\n\nLet me take you on a _slightly caffeinated, occasionally chaotic_, but deeply fulfilling journey through my life in clubs and communities. A place where introverts become leaders.\n\nI was looking to contribute, to lead, to build. Somewhere along the way, _I realised I was the one being built._\n\nI had one goal: _do cool stuff and maybe get a free t-shirt._\n\nThey say life is a journey.\n\n**Mine?** _More like a browser with 47 tabs open and zero chill._\n\nI started like everyone does: confused, overenthusiastic, and with zero idea what an agenda is. I said yes to one meeting. That meeting turned into a position. That position turned into \"Hey, can you just lead this whole thing?\" And suddenly I was juggling more roles than a Marvel multiverse.\n\n![Front page of CFC Pokhara's Periodical issued 1 June 2025, carrying the essay In Trying to Lead, I Learned to Be Led by Community]({{image:/images/blog/cfc-periodical-2025-06-leadership.webp}})\n\n*The essay as it first appeared in CFC Pokhara's Periodical, issued 1 June 2025. Page design and illustrations: Code for Change Pokhara.*\n\n## The club diaries: where it all got real\n\n### Leo Club of Pokhara Abhiyan\n\nThis is where I wore a formal shirt on purpose and addressed a crowd without mentally blacking out for the first time.\n\nI was an _introvert_ back then, giving my first training session to tiny tots while battling serious _stage fright_. I had no idea how I would make it through ten whole minutes. Ironically, my co-trainer ended up blaming me _for taking too much time._\n\nI showed up as a curious volunteer and trainer, and somehow left as President. _(Honestly, I blinked and the sash was already on me.)_\n\nLeo Club taught me to serve with heart and lead with purpose, while also mastering the art of saying \"Namaste\".\n\n### What I learned\n\n- Service brings peace. _And occasional chaos._\n- Service is satisfying. _Until you are carrying 50 chairs up the stairs and standing until the programme ends._\n- Public speaking becomes easier _(not easier at all, still learning, just flexing for now)_ after you embarrass yourself four times in a row.\n\nThanks to Leo, I discovered the magical art of leading with purpose, and the even harder magic of saying \"no\" to _\"just one more responsibility\"._\n\n### LA GRANDEE TechTalk\n\n_This one was chaotic good._\n\nI gave pep talks that felt like TED Talks and met some incredible young minds along the way. Somehow everyone thought I had it all under control.\n\n_(Spoiler: I did not.)_\n\n### HULT Prize Campus Director: a beautiful disaster\n\nEver heard the phrase \"fake it till you make it\"?\n\nYeah. I faked it, gave my 100 percent, and still did not quite make it.\n\n### What I learned\n\n- You cannot win alone.\n- Starting something new is hard. Really hard. _\"I need five coffees a day\"_ hard.\n- Teamwork beats solo suffering.\n- Failing is okay if you are funny about it later.\n\n### Been around, a lot\n\nI have also been Treasurer, Advisor and more in other organisations. Let's hold those stories for another day.\n\n## Next up: Code for Change, my entry-level chaos\n\nThen came the big one: Code for Change.\n\nI joined as a College Representative. One moment _I'm just helping out_, next moment, bam, I'm the Project Lead.\n\nI was hoping to do \"a little bit\" and somehow became the Project Lead. _(Again, not flexing at all. I swear these promotions happen faster than I can update my LinkedIn.)_\n\nCFC became my part-time job, therapy session and second home, all rolled into one.\n\nI learned how to actually build things, manage people and navigate the mystical art of team dynamics without losing my mind. _(Without entirely losing my mind.)_\n\nThis tenure at CFC has been full of real impact, from technical events to community building. I have met people who challenge me, inspire me, and remind me to send the Google Form on time.\n\n### If Leo taught me to speak, CFC taught me to act, build and execute\n\n- To move beyond ideas and into real execution.\n- To build something that lasts.\n- To lead without losing yourself. _(Okay, fine. Maybe a little of myself. Like my weekends.)_\n\nThis community taught me things I did not even know I needed to learn. Like:\n\n- How to lead without losing your mind _(still working on it)_.\n- How to be the person who asks _\"Can we hop on a quick call?\"_ at 11:47 pm.\n- How to follow, how to listen, and how to trust a team that sometimes forgets deadlines but never forgets to show up.\n- Actual project management.\n\nI met incredible people, faced terrifying deadlines, and learned the three sacred pillars of community work:\n\n1. If it is not on Google Drive, it does not exist.\n2. There is always one person who forgets the task, even if it is you.\n3. Everyone loves pizza at meetings but forgets to bring the budget.\n\nSomewhere in between, I have been \"also here\" at various events: volunteering, organising, cheering, and somehow always being handed the mic for \"just a few words\".\n\nMy go-to phrase? _\"I wasn't prepared, but...\"_ followed by a five-minute TED Talk.\n\n## In conclusion?\n\nJoin a community. Get overwhelmed. Learn stuff. Teach stuff. Forget to eat. Repeat.\n\nAnd slowly, without realising it, you go from asking **\"What do I do?\"** to **\"How can I help?\"**\n\nIf you are wondering how I balanced it all: I didn't.\n\n_My life was one giant overlapping Venn diagram of chaos, commitment and community._\n\nBut every role, every meeting, every _\"Can you handle this?\"_ moment made me who I am.\n\nTo sum it up?\n\nJoin a club.\n\nLose your peace.\n\nFind your people.\n\nAccidentally become president.\n\nRepeat.\n\n## So, what's next?\n\n_I can do this all day. (Just like Captain America.)_\n\nWorld domination? Maybe.\n\nAnother workshop? Probably.\n\nA three-day break? Definitely. _(This time you take a guess: yes or no.)_\n\nLet's see.\n\n**Now if you'll excuse me, I have three meetings, two events and one existential crisis to attend.**"
+    },
+    {
+      "slug": "quantum-computing-dawn-of-new-era",
+      "title": "Quantum Computing: The Dawn of a New Computational Era",
+      "excerpt": "Explore quantum computing, from qubits and superposition to quantum supremacy, real-world applications, and the challenges shaping the future of computing.",
+      "date": "2025-03-01",
+      "updated": "2026-11-02",
+      "category": "Technology",
+      "tags": [
+        "Quantum Computing",
+        "Qubits",
+        "Superposition",
+        "Quantum Supremacy",
+        "Future of Computing"
+      ],
+      "draft": false,
+      "cover": {
+        "path": "/images/blog/quantum-computing-cover.webp",
+        "alt": "Cover graphic reading: Quantum computing. The dawn of a new computational era."
+      },
+      "origin": {
+        "publication": "CFC Pokhara's Periodical",
+        "organisation": "Code for Change Pokhara",
+        "note": "This version keeps the central ideas of the article I wrote for CFC Pokhara's Periodical on 1 March 2025, with edits to grammar, structure and technical accuracy. Some historical claims and examples were clarified."
+      },
+      "body": "Quantum computing represents a quantum leap in the art of computation. It promises to perform calculations that are extremely difficult, or practically impossible, for classical digital computers to complete efficiently.\n\nThis article looks at the history of computing, the fundamental principles of quantum computing, what has been achieved so far, and the challenges that lie ahead.\n\n![Front page of CFC Pokhara's Periodical issued 1 March 2025, carrying the article Quantum Computing: The Dawn of a New Computational Era]({{image:/images/blog/cfc-periodical-2025-03-quantum.webp}})\n\n*The article as it first appeared in CFC Pokhara's Periodical, issued 1 March 2025. Page design and image: Code for Change Pokhara.*\n\n## The evolution of computers\n\nComputing has gone through three fundamental stages.\n\n### 1. Analog computers\n\nPioneered by Charles Babbage and other early innovators, mechanical computing machines laid the groundwork for every computational device that followed.\n\nAnalog computers use continuously varying physical quantities to represent and solve mathematical problems. Historically, such systems were used to simulate physical phenomena, including the motion of celestial bodies.\n\n### 2. Digital computers\n\nAlan Turing's conceptualisation of the Turing Machine gave modern computing its theoretical foundation.\n\nDigital computers operate on binary bits, represented as 0s and 1s. They have transformed every industry through their speed, reliability and efficiency, carried by the rapid advance of transistor technology.\n\n### 3. Quantum computers\n\nQuantum computers draw on the principles of quantum mechanics, a field advanced significantly by physicists such as Richard Feynman.\n\nUnlike classical bits, quantum bits, or _qubits_, can exist in superpositions of the states 0 and 1. This property lets quantum computers process information differently from classical machines, and potentially solve certain complex problems much more efficiently.\n\n## What are quantum computers?\n\nQuantum computers use quantum-mechanical systems, such as atoms, ions or superconducting circuits, to represent and manipulate information.\n\nWhere a classical computer processes information through binary states, a quantum computer uses qubits that can exist in a superposition of states. That opens up new ways of attacking problems that involve enormous amounts of data and complex mathematics.\n\n### Understanding superposition\n\nOne of the fundamental principles of quantum computing is **superposition**.\n\nIn classical computing, a bit represents either 0 or 1 at any given moment. In quantum computing, a qubit can exist in a combination of both states until it is measured.\n\nThe best-known illustration is **Schrödinger's cat**, a thought experiment used to show how strange quantum superposition is. The experiment is theoretical, but it helps explain how quantum systems behave differently from the objects of everyday life.\n\n## How much faster are quantum computers?\n\nOne of the most common questions about quantum technology is simple: how much faster is a quantum computer than a digital one?\n\nThe answer depends on the problem being solved.\n\nDigital computers process information with bits, each either 0 or 1. Quantum computers use qubits that can exist in superpositions of those states.\n\nTwo classical bits represent one of four combinations at a time:\n\n- 00\n- 01\n- 10\n- 11\n\nTwo qubits can exist in a superposition involving all four of those basis states at once. As the number of qubits grows, the mathematical space that describes the system grows exponentially.\n\nThat does not mean a quantum computer automatically performs every calculation exponentially faster. Its advantage depends on specialised quantum algorithms that exploit superposition, interference and entanglement. For the right problems, though, a quantum computer may significantly outperform even the most powerful classical machines.\n\n## What has been achieved so far?\n\n### Quantum supremacy\n\nQuantum supremacy, also called quantum computational advantage, is the demonstration of a quantum processor completing a computational task beyond the practical reach of classical computers.\n\nIn 2019, Google announced a milestone using its **Sycamore** processor, which ran 53 operational qubits during the experiment. Google reported that the processor finished a specialised task in about 200 seconds, and estimated that a leading classical supercomputer would need around 10,000 years for the same task.\n\nThat comparison was later challenged as researchers developed better classical simulation techniques. Even so, the experiment stands as an important milestone in quantum computing research.\n\nIBM, Microsoft, Amazon and Google have continued to develop quantum processors, error-correction techniques and the infrastructure around them. Together, that work shows steady progress toward more powerful and more reliable quantum systems.\n\n## Will quantum computers replace digital computers?\n\nThe short answer is **no, at least not in the foreseeable future**.\n\nQuantum computers are complex, expensive and difficult to operate. They face serious engineering challenges, including sensitivity to their environment and the need for sophisticated error correction.\n\nClassical computers remain extremely good at everyday tasks: browsing the web, running applications, managing databases and processing business information.\n\nQuantum computers are more likely to complement classical systems by taking on specialised problems that conventional architectures find exceptionally hard. Rather than replacing digital computers, quantum computing is expected to extend what computation can do.\n\n## What problems can quantum computers solve?\n\nQuantum computing could contribute to several important scientific and technological fields.\n\n### 1. Unstructured data and complex analysis\n\nQuantum algorithms may offer new approaches to certain mathematical, optimisation and data-analysis problems. Whether they bring practical advantages for general unstructured data processing is still an active research question.\n\n### 2. Supply chains and logistics\n\nQuantum computing could improve certain optimisation problems in supply chain management, transport networks, scheduling and resource allocation, helping organisations explore complex combinations of decisions more efficiently.\n\n### 3. Weather forecasting\n\nWeather forecasting needs sophisticated mathematical models and enormous computing resources. Quantum computing may eventually contribute to scientific simulation and numerical modelling, although practical advantages for operational forecasting have not yet been shown.\n\n### 4. Drug discovery and medical research\n\nOne of the most promising applications is the simulation of molecules and chemical interactions. Better molecular simulation could support drug discovery and the development of new treatments for diseases such as cancer.\n\nQuantum computers are not a cure for anything by themselves, but they may become valuable tools for the researchers looking for one.\n\n### 5. Encryption and cryptography\n\nQuantum computing could reshape cybersecurity. A powerful, fault-tolerant quantum computer could break some of the public-key cryptographic systems in wide use today.\n\nThat prospect has driven the development of post-quantum cryptography, designed to protect digital information against future quantum attacks.\n\n## What are the challenges?\n\n### Decoherence\n\nThe biggest obstacle facing quantum computers is **quantum decoherence**.\n\nQuantum systems are extremely sensitive to their surroundings. Heat, electromagnetic interference and other noise can disturb the delicate quantum states that computation depends on. When those interactions make quantum information lose its useful coherence, errors follow.\n\nKeeping coherence demands carefully controlled environments and advanced engineering. Many quantum platforms run at temperatures close to absolute zero to reduce thermal noise, although not every quantum technology needs that.\n\nBeyond decoherence, researchers have to solve qubit stability, scalability, error correction and the considerable cost of building and running these machines. Overcoming all of this is what stands between today's experiments and large-scale, fault-tolerant quantum computers.\n\n## Conclusion\n\nQuantum computing is a remarkable step forward in how we understand computation. By drawing on quantum mechanics, it offers new ways to solve problems that may sit beyond the practical reach of classical computers.\n\nThe field has reached significant research milestones, but it still faces major challenges, above all decoherence, error correction and scale.\n\nQuantum computers are unlikely to replace traditional digital computers. They are more likely to become specialised tools for important scientific and computational problems.\n\nAs this quantum era unfolds, the meeting of quantum mechanics and computer science will keep opening new ground for research and discovery.\n\n**The future of computing may not be classical or quantum, but both.**"
+    }
+  ]
+}

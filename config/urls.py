@@ -14,6 +14,7 @@ urlpatterns = [
     path('admin/markdown-images/', markdown_images, name='markdown-images'),
     path('admin/', admin.site.urls),
     path('api/agent/', include('agent_content.urls')),
+    path('api/v1/', include('api.urls')),  # JSON for the Next.js frontend
     path('projects/', include('projects.urls')),
     path('blog/', include('blog.urls')),
     path('contact/', include('contact.urls')),
