@@ -1,62 +1,89 @@
-# Editing the site
+# How to edit prashantadhikari.com
 
-Sign in at https://prashantadhikari.com/admin/ with your username. After three wrong passwords the page shows your password hint; after ten, sign-in pauses for 15 minutes. Every save appears on prashantadhikari.com within a few seconds. Reload the page to see it.
+For anyone looking after the website. No technical knowledge needed.
 
-## Where things live
+## Signing in
 
-**Your details: Core > Site profile.** Name, job title (the "role" field), tagline (the line under the big home heading), personal email, location and social links (the logos in the footer and on the contact page) are at the top. The **Site details** box below holds the work email, phone (shown only when filled in), current roles (one per line, primary first), languages, topics for search engines, the home page H1, and the two hero photos.
+Go to **prashantadhikari.com/admin** and sign in with the username and password you were given.
 
-**Page titles for Google: Portfolio site > Pages.** One row per page. The search description should be 140 to 160 characters; the list shows the count. Change "updated" when the page's content really changes, so the sitemap stays honest.
+- After 3 wrong passwords, a password hint appears under the form.
+- After 10 wrong passwords, signing in pauses for 15 minutes. Wait, then try again.
 
-**Headings, intros and buttons: Portfolio site > Sections.** Every section of every page has one row, named by page and section (`home.whatIDo`, `community.events`...). Filter by page on the right. In a section:
+## The dashboard
 
-- **Eyebrow**: the small label above the heading.
-- **Heading**: one line per line, usually in capitals.
-- **Accent line**: which line is orange (1 or 2), or empty for none.
-- **Intro / body**: the paragraph(s). Some sections use body for a second line, for example the Zenox programme dates or the privacy policy's "last updated" date.
-- **Button text and link**: a path like `/contact` or a full `https://` address.
-- **Image**: for the sections that show one (community band, Zenox feature, community page photo).
+The first screen after signing in.
 
-The **note** at the top of each section says where it appears.
+- **Four numbers at the top:** published blog posts, unread messages, content items on the site, and pictures in the image library. Click any of them to open that list.
+- **Your website pages:** one card per page of the site. Click one to edit that page.
+- **Needs your attention:** things worth a look, such as unread messages, unpublished posts, or a Google description that is too long or too short. Click a line to fix it.
+- **Quick actions:** write a blog post, add an event, upload a picture, or edit on the website.
+- **Recent changes and Latest messages:** who changed what, and the newest messages.
 
-**Lists.** Stats, What I do cards, Programmes, Pillars, Organisations, Testimonials, Roles, Events, Timeline entries, Story chapters, Bios and Privacy sections all work the same way:
+## Two ways to change something
 
-- **Order**: lower numbers first. Edit it straight from the list and press Save at the bottom.
-- **Visible**: untick to hide something without deleting it.
-- **Lines fields** (points, beats): one item per line.
-- **Paragraph fields** (story chapters, bios, privacy): leave a blank line between paragraphs.
+### 1. Click it on the website (easiest)
 
-**Roles** feed both the Work and Community pages. The *section* field decides where a role appears. The optional *anchor* (for example `zenox`) makes a link target like `/work#zenox`; the header menu links to some of these, so keep those anchors.
+1. Press **Edit on the website** (on the dashboard or in the menu). The website opens in edit mode.
+2. Every part of the page now has an orange **Edit** button in its top right corner.
+3. Click the button on the part you want to change. The admin opens on exactly that part.
+4. Change the text or picture and press **Save**.
+5. You come straight back. Reload the website page to see the change.
 
-**Events** show in order: keep the latest at the top (order 0).
+Edit mode only shows for you. To leave it, press **Exit edit mode** at the bottom of the screen.
 
-**Organisations** fill the home page list. Tick *in footer "Places"* for the ones in the footer.
+### 2. Page by page in the admin
 
-## Images
+Open a page from **Website pages** in the menu (Home page, About page, ...). The page is shown block by block, top to bottom, as visitors see it:
 
-Upload in **Core > Images**, or with the **+** next to any image field. Each upload is converted to WebP, scaled to fit 1600 × 1600 and stripped of camera and location data. Write the **alt text** as a description of the photo: it is read by screen readers and search engines.
+- the dark panels show the current text and picture of each block: click a panel, or **Edit text**, to change it;
+- the boxes underneath are the items in that block (cards, events, roles...): click one to edit it;
+- **Add ...** adds a new item in that block;
+- **Reorder or hide** opens the list, where you can drag items into a new order and untick **Visible** to hide one without deleting it.
 
-**Image position** (for example `50% 20%`) moves the crop: the first number is left to right, the second top to bottom. `50% 20%` keeps the top of a portrait in frame.
+After **Save** you always come back to the same place.
 
-Hero photos: the desktop one is shown roughly square with the face right of centre; the mobile one is a 3:4 portrait.
+## Writing text
+
+- **Headings** are written one line per line, usually in capitals. **Accent line** is the line shown in orange: 1 for the first line, 2 for the second, empty for none.
+- **Paragraph fields** (story, bios, privacy): leave an empty line between paragraphs.
+- **List fields** (points, timeline years): one item per line.
+- **Button link**: a page of the site such as `/contact`, or a full address starting with `https://`.
+
+The website shows your change within a few seconds of saving.
+
+## Pictures
+
+Open **Images** in the menu, then **Add**, choose the file and write a short description of what the picture shows (the "alt text"). It is read aloud to blind visitors and used by Google.
+
+To use a picture somewhere, edit that block or item and pick it in the **Picture** field. Start typing its description to find it, or use **+** to upload a new one right there.
+
+Pictures are resized and cleaned automatically. **Picture crop** decides which part stays in view: `50% 20%` keeps the top of a photo, `50% 50%` the middle.
 
 ## Blog posts
 
-**Blog > Posts**. Write in Markdown; the toolbar has a preview and an image picker. Fill in:
+**Blog posts** → **Add**. Write the post in the editor; the toolbar has a preview and a picture button.
 
-- **Excerpt**: the summary shown in lists and search results. Aim for 140 to 160 characters.
-- **Status**: *Published* to show the post. A future **published date** schedules it.
-- **Cover**: optional. Add a description.
-- **Category** and **tags**.
-- **First published in**, at the bottom: for pieces that appeared elsewhere first, such as the CFC Pokhara periodical. It shows as a credit line under the post.
-- **Original address**: only if the post's main copy lives on another site (for example Medium). Search engines then treat that address as the original.
+- **Excerpt**: one or two sentences shown in lists and on Google.
+- **Status**: *Draft* keeps it hidden; *Published* shows it. A published date in the future schedules it.
+- **First published in**, at the bottom: if the piece appeared elsewhere first, for example the CFC Pokhara periodical.
 
-The editorial checklist on each post gives suggestions. It never blocks saving.
+The checklist on each post gives suggestions. It never stops you saving.
 
 ## Messages
 
-**Contact > Contact submissions** lists every message sent through the site's contact form, newest first. Tick *read* as you deal with them. Delete a message when someone asks you to, and delete it from your inbox too if it was also emailed.
+**Messages** lists what people sent through the contact form, newest first. Opening a message marks it as read. Reply from your own email.
 
-## Hidden upstream screens
+## Search titles (Google)
 
-The template this CMS is built on also has projects, focus areas, experience, certifications and page texts. The Next.js site does not use them, so their admin screens are hidden. Their data is kept. To show them again, remove them from `HIDDEN_UPSTREAM` in `portfolio/admin.py`.
+**All content (advanced) → Search titles (SEO)** holds the title and description Google shows for each page. Keep descriptions between 140 and 160 characters; the dashboard warns you when one is outside that range.
+
+## If something goes wrong
+
+- **A change does not show:** wait 30 seconds and reload. Changes show within seconds; at most it takes 15 minutes.
+- **Something disappeared:** check that **Visible** is ticked for it.
+- **Undoing a change:** each edit form has a **History** button with every earlier version and who made it.
+- **Deleted something by mistake:** ask the site owner. The database is backed up every night.
+
+## Where everything is (advanced)
+
+**All content (advanced)** in the menu lists every kind of content as a plain list: section texts, numbers, cards, programmes, organisations, testimonials, roles, events, timeline, story, bios, privacy sections, education, skills, blog categories and tags. It is the same content the page screens show, grouped by type instead of by page.

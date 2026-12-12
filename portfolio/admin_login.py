@@ -50,8 +50,11 @@ def wrap_login(original_login):
         minutes = _setting('ADMIN_LOCKOUT_MINUTES', 15)
 
         if request.method == 'POST' and failures >= lockout_after:
-            return render(request, LOGIN_TEMPLATE, {'locked_out': True, 'minutes': minutes,
-                                                    'title': 'Too many attempts'}, status=429)
+            from django.contrib import admin
+
+            context = {**admin.site.each_context(request), 'locked_out': True, 'minutes': minutes,
+                       'title': 'Too many attempts'}
+            return render(request, LOGIN_TEMPLATE, context, status=429)
 
         response = original_login(request, extra_context=extra_context)
 

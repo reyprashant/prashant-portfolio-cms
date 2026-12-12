@@ -1,0 +1,183 @@
+{% extends "admin/base.html" %}
+{% comment %}
+  Page editor (/admin/pages/<page>/). Data: portfolio/page_editor.py; page structure: portfolio/page_map.py.
+  Each block previews what is on the website now; everything is clickable to edit.
+{% endcomment %}
+{% load humanize %}
+
+{% block title %}{{ page.title }} | {{ site_title }}{% endblock %}
+
+{% block branding %}{% include "unfold/helpers/site_branding.html" %}{% endblock %}
+
+{% block content %}
+<div class="pa">
+  <nav class="pa-tabs" aria-label="Website pages">
+    {% for key, name, icon in pages %}
+      <a class="pa-tab{% if key == page_key %} is-active{% endif %}" href="{% url 'admin:page-editor' key=key %}"{% if key == page_key %} aria-current="page"{% endif %}>
+        <span class="material-symbols-outlined">{{ icon }}</span>{{ name }}
+      </a>
+    {% endfor %}
+  </nav>
+
+  <header class="pa-hello">
+    <div>
+      <p class="pa-eyebrow">Editing · {{ page.path }}</p>
+      <h1 class="pa-h1">{{ page.title }}</h1>
+      <p class="pa-lead">{{ page.intro|default:"Blocks are listed top to bottom, as on the website. Click Edit on any block, change the text or photo, and press Save: the website updates within a few seconds." }}</p>
+    </div>
+    <div class="pa-actions">
+      <a class="pa-btn pa-btn-ghost" href="{{ live_url }}" target="_blank" rel="noopener">
+        <span class="material-symbols-outlined">open_in_new</span> Open this page
+      </a>
+      <a class="pa-btn pa-btn-primary" href="{{ edit_mode_url }}" target="_blank" rel="noopener">
+        <span class="material-symbols-outlined">touch_app</span> Edit on the website
+      </a>
+    </div>
+  </header>
+
+  <ol class="pa-blocks">
+  {% for block in blocks %}
+    <li class="pa-block" id="{{ block.id }}">
+      <div class="pa-block-head">
+        <span class="pa-block-no">{{ forloop.counter }}</span>
+        <div class="pa-block-title">
+          <h2 class="pa-h2">{{ block.title }}</h2>
+          {% if block.help %}<p class="pa-muted">{{ block.help }}</p>{% endif %}
+        </div>
+        {% if block.section %}
+          <a class="pa-btn pa-btn-primary" href="{{ block.section.edit }}"><span class="material-symbols-outlined">edit</span> Edit text</a>
+        {% elif block.profile %}
+          <a class="pa-btn pa-btn-primary" href="{{ block.profile.edit }}"><span class="material-symbols-outlined">edit</span> Edit details</a>
+        {% elif block.record %}
+          <a class="pa-btn pa-btn-primary" href="{{ block.record.edit }}"><span class="material-symbols-outlined">edit</span> Edit</a>
+        {% endif %}
+      </div>
+
+      {% if block.hero %}
+        <div class="pa-preview pa-hero-preview">
+          <div>
+            <a class="pa-click" href="{{ block.hero.edit_profile }}" title="Edit the H1 and tagline">
+              <p class="pa-pv-eyebrow">{{ block.hero.title }}</p>
+            </a>
+            {% if block.section %}
+              <a class="pa-click" href="{{ block.section.edit }}" title="Edit the big tagline and buttons">
+                <p class="pa-pv-heading">{% for line in block.section.heading %}<span class="{% if forloop.counter0 == block.section.accent %}pa-accent{% endif %}">{{ line }}</span>{% endfor %}</p>
+              </a>
+            {% endif %}
+            <a class="pa-click" href="{{ block.hero.edit_profile }}" title="Edit the tagline">
+              <p class="pa-pv-intro">{{ block.hero.tagline }}</p>
+            </a>
+            {% if block.section.buttons %}
+              <a class="pa-click pa-pv-buttons" href="{{ block.section.edit }}">
+                {% for label, href in block.section.buttons %}<span class="pa-pv-button{% if not forloop.first %} is-ghost{% endif %}">{{ label }}</span>{% endfor %}
+              </a>
+            {% endif %}
+          </div>
+          <a class="pa-click pa-hero-photos" href="{{ block.hero.edit_profile }}" title="Change the photos">
+            {% if block.hero.desktop %}<figure><img src="{{ block.hero.desktop }}" alt=""><figcaption>Desktop photo</figcaption></figure>{% endif %}
+            {% if block.hero.mobile %}<figure><img src="{{ block.hero.mobile }}" alt=""><figcaption>Phone photo</figcaption></figure>{% endif %}
+          </a>
+        </div>
+        <p class="pa-muted pa-note">Name, H1, tagline and photos: <a class="pa-link" href="{{ block.hero.edit_profile }}">Your profile</a>. Big heading and buttons: <a class="pa-link" href="{{ block.section.edit }}">Edit text</a>.</p>
+
+      {% elif block.section %}
+        <a class="pa-preview pa-click" href="{{ block.section.edit }}" title="Click to edit">
+          <div class="pa-pv-text">
+            {% if block.section.empty %}<p class="pa-muted">Empty. Click to add text.</p>{% endif %}
+            {% if block.section.eyebrow %}<p class="pa-pv-eyebrow">{{ block.section.eyebrow }}</p>{% endif %}
+            {% if block.section.heading %}<p class="pa-pv-heading">{% for line in block.section.heading %}<span class="{% if forloop.counter0 == block.section.accent %}pa-accent{% endif %}">{{ line }}</span>{% endfor %}</p>{% endif %}
+            {% if block.section.intro %}<p class="pa-pv-intro">{{ block.section.intro }}</p>{% endif %}
+            {% if block.section.body %}<p class="pa-pv-body">{{ block.section.body }}</p>{% endif %}
+            {% if block.section.buttons %}<div class="pa-pv-buttons">{% for label, href in block.section.buttons %}<span class="pa-pv-button{% if not forloop.first %} is-ghost{% endif %}" title="{{ href }}">{{ label }}</span>{% endfor %}</div>{% endif %}
+          </div>
+          {% if block.section.image %}<img class="pa-pv-image" src="{{ block.section.image }}" alt="">{% endif %}
+          <span class="pa-edit-chip"><span class="material-symbols-outlined">edit</span> Edit</span>
+        </a>
+      {% endif %}
+
+      {% if block.profile %}
+        <a class="pa-preview pa-preview-light pa-click" href="{{ block.profile.edit }}">
+          <dl class="pa-dl">
+            {% for label, value in block.profile.rows %}<div><dt>{{ label }}</dt><dd>{{ value|default:"(empty)" }}</dd></div>{% endfor %}
+            <div><dt>Social links</dt><dd>{% for label, url in block.profile.social %}{{ label }}{% if not forloop.last %}, {% endif %}{% empty %}(none){% endfor %}</dd></div>
+          </dl>
+          <span class="pa-edit-chip"><span class="material-symbols-outlined">edit</span> Edit</span>
+        </a>
+      {% endif %}
+
+      {% if block.record %}
+        <a class="pa-preview pa-preview-light pa-click" href="{{ block.record.edit }}">
+          <p><strong>{{ block.record.text|default:"Nothing yet. Click to add." }}</strong></p>
+          {% if block.record.detail %}<p class="pa-muted">{{ block.record.detail }}</p>{% endif %}
+          <span class="pa-edit-chip"><span class="material-symbols-outlined">edit</span> Edit</span>
+        </a>
+      {% endif %}
+
+      {% if block.list %}
+        <div class="pa-list-head">
+          <h3 class="pa-h3">{{ block.list.title|default:"Items" }} <span class="pa-count">{{ block.list.items|length }}</span></h3>
+          <div class="pa-actions">
+            {% if block.list.reorder %}<a class="pa-btn pa-btn-ghost pa-btn-sm" href="{{ block.list.reorder }}"><span class="material-symbols-outlined">swap_vert</span> Reorder or hide</a>{% endif %}
+            {% if block.list.add %}<a class="pa-btn pa-btn-sm" href="{{ block.list.add }}"><span class="material-symbols-outlined">add</span> Add {{ block.list.noun }}</a>{% endif %}
+          </div>
+        </div>
+        <div class="pa-tiles">
+          {% for item in block.list.items %}
+            <a class="pa-tile{% if item.hidden %} is-hidden{% endif %}" href="{{ item.edit }}">
+              {% if item.image %}<img src="{{ item.image }}" alt="">{% endif %}
+              <span class="pa-tile-text">
+                <span class="pa-tile-label">{{ item.label }}</span>
+                {% if item.subtitle %}<span class="pa-muted">{{ item.subtitle }}</span>{% endif %}
+              </span>
+              {% if item.hidden %}<span class="pa-badge">Hidden</span>{% endif %}
+              <span class="material-symbols-outlined pa-tile-edit">edit</span>
+            </a>
+          {% empty %}
+            <p class="pa-empty">Nothing here yet. Use “Add {{ block.list.noun }}”.</p>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      {% if block.posts %}
+        <div class="pa-list-head">
+          <h3 class="pa-h3">All posts <span class="pa-count">{{ block.posts.items|length }}</span></h3>
+          <a class="pa-btn pa-btn-sm" href="{{ block.posts.add }}"><span class="material-symbols-outlined">add</span> Write a new post</a>
+        </div>
+        <div class="pa-tiles">
+          {% for post in block.posts.items %}
+            <a class="pa-tile" href="{{ post.edit }}">
+              <span class="pa-tile-text">
+                <span class="pa-tile-label">{{ post.label }}</span>
+                <span class="pa-muted">{{ post.date|date:"j M Y" }}</span>
+              </span>
+              <span class="pa-badge{% if not post.draft %} is-good{% endif %}">{{ post.status }}</span>
+              <span class="material-symbols-outlined pa-tile-edit">edit</span>
+            </a>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      {% if block.messages %}
+        <div class="pa-list-head">
+          <h3 class="pa-h3">Latest messages <span class="pa-count">{{ block.messages.unread }} unread</span></h3>
+          <a class="pa-btn pa-btn-sm pa-btn-ghost" href="{{ block.messages.all }}">All messages</a>
+        </div>
+        <div class="pa-tiles">
+          {% for m in block.messages.items %}
+            <a class="pa-tile" href="{{ m.edit }}">
+              <span class="pa-tile-text">
+                <span class="pa-tile-label">{{ m.label }}</span>
+                <span class="pa-muted">{{ m.subtitle }} · {{ m.date|naturaltime }}</span>
+              </span>
+              {% if m.unread %}<span class="pa-badge is-good">New</span>{% endif %}
+            </a>
+          {% empty %}
+            <p class="pa-empty">No messages yet.</p>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+</div>
+{% endblock %}

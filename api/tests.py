@@ -217,6 +217,62 @@ class AdminLoginTests(TestCase):
         from portfolio.models import FailedLogin
         self.assertFalse(FailedLogin.objects.exists())
         dashboard = self.client.get('/admin/')
-        self.assertContains(dashboard, 'Dashboard')
-        content = dashboard.content.decode()
-        self.assertLess(content.index('Portfolio site'), content.index('Authentication'))
+        self.assertContains(dashboard, 'Your website pages')
+
+
+@override_settings(MEDIA_ROOT=MEDIA, **TEST_SETTINGS)
+class EditorExperienceTests(SeededTestCase):
+    """The non-technical editing flow: dashboard, page editor, return to page after Save."""
+
+    def setUp(self):
+        user = get_user_model().objects.create_superuser('prashant', 'p@example.com', 'pw', first_name='Prashant')
+        self.client.force_login(user)
+
+    def test_dashboard_shows_kpis_pages_and_attention(self):
+        response = self.client.get('/admin/')
+        for text in ('Hello, Prashant.', 'Published blog posts', 'Unread messages', 'Content items', 'Images',
+                     'Home page', 'Community page', 'Needs your attention', 'Quick actions'):
+            self.assertContains(response, text)
+
+    def test_every_page_editor_renders_its_blocks(self):
+        from portfolio.page_map import PAGES
+
+        for key, page in PAGES.items():
+            response = self.client.get(f'/admin/pages/{key}/')
+            self.assertEqual(response.status_code, 200, key)
+            for block in page['blocks']:
+                self.assertContains(response, f'id="{block["id"]}"', msg_prefix=key)
+        self.assertEqual(self.client.get('/admin/pages/nope/').status_code, 404)
+
+    def test_page_editor_shows_live_content_with_edit_links(self):
+        response = self.client.get('/admin/pages/community/')
+        self.assertContains(response, 'CodeFest 2026')
+        event = pm.Event.objects.get(name='CodeFest 2026')
+        self.assertContains(response, f'/admin/portfolio/event/{event.pk}/change/?next=')
+        self.assertContains(response, '/admin/portfolio/role/add/?section=community_current')
+
+    def test_save_returns_to_the_block(self):
+        event = pm.Event.objects.get(name='CodeFest 2026')
+        back = '/admin/pages/community/#community.events'
+        url = f'/admin/portfolio/event/{event.pk}/change/?next=' + back.replace('#', '%23')
+        form = {'name': 'CodeFest 2026', 'role': event.role, 'description': 'Updated.', 'date': '', 'location': '',
+                'image': '', 'image_position': '', 'is_visible': 'on', 'order': event.order, '_save': 'Save'}
+        response = self.client.post(url, form)
+        self.assertEqual(response.status_code, 302, getattr(response, 'context_data', {}) and
+                         response.context_data.get('adminform') and response.context_data['adminform'].form.errors)
+        self.assertEqual(response['Location'], back)
+        event.refresh_from_db()
+        self.assertEqual(event.description, 'Updated.')
+
+    def test_next_must_stay_on_this_site(self):
+        event = pm.Event.objects.first()
+        url = f'/admin/portfolio/event/{event.pk}/change/?next=https://evil.example.com/'
+        form = {'name': event.name, 'role': event.role, 'description': event.description, 'date': '',
+                'location': '', 'image': '', 'image_position': '', 'is_visible': 'on', 'order': event.order,
+                '_save': 'Save'}
+        response = self.client.post(url, form)
+        self.assertNotEqual(response.get('Location'), 'https://evil.example.com/')
+
+    def test_sidebar_go_links(self):
+        self.assertEqual(self.client.get('/admin/go/edit/')['Location'], '/?edit=1')
+        self.assertEqual(self.client.get('/admin/go/website/')['Location'], '/')

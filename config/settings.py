@@ -48,6 +48,8 @@ if not DEBUG:
 # Application definition
 
 INSTALLED_APPS = [
+    # Admin theme (portfolio/admin_settings.py). Must come before django.contrib.admin.
+    'unfold',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -56,6 +58,7 @@ INSTALLED_APPS = [
     'whitenoise.runserver_nostatic',  # dev too: files re-checked on every load, never stale
     'django.contrib.staticfiles',
     'django.contrib.sitemaps',
+    'django.contrib.humanize',  # "2 hours ago" on the admin dashboard
 
     'core',
     'projects',
@@ -84,7 +87,8 @@ ROOT_URLCONF = 'config.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [BASE_DIR / 'templates'],
+        # portfolio/admin_templates overrides admin pages (dashboard); it must win over the apps' templates.
+        'DIRS': [BASE_DIR / 'portfolio' / 'admin_templates', BASE_DIR / 'templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -214,3 +218,10 @@ ADMIN_LOCKOUT_MINUTES = env.int('ADMIN_LOCKOUT_MINUTES', default=15)
 # so the public pages never receive its cookies. No trailing slash: it must also match "/admin" itself.
 SESSION_COOKIE_PATH = env('ADMIN_COOKIE_PATH', default='/')
 CSRF_COOKIE_PATH = env('ADMIN_COOKIE_PATH', default='/')
+
+# After signing in, go to the admin dashboard (the Unfold sign-in form has no "next" field).
+LOGIN_URL = '/admin/login/'
+LOGIN_REDIRECT_URL = '/admin/'
+
+# Admin look and navigation (Unfold). See portfolio/admin_settings.py.
+from portfolio.admin_settings import UNFOLD  # noqa: E402,F401

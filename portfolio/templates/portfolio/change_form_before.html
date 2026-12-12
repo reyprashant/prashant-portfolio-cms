@@ -1,0 +1,8 @@
+{% comment %}Shown above edit forms opened from the page editor or the website's edit mode.{% endcomment %}
+{% if return_to %}
+  <div class="pa-back-banner">
+    <span class="material-symbols-outlined">undo</span>
+    <span>When you press <strong>Save</strong>, you go straight back to where you were.
+      <a href="{{ return_to }}" style="text-decoration:underline">Go back without saving</a></span>
+  </div>
+{% endif %}

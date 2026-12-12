@@ -9,6 +9,7 @@ requires-python = ">=3.12,<4.0"
 dependencies = [
     "django (>=5.2,<6.0)",
     "django-environ (>=0.14.0,<0.15.0)",
+    "django-unfold (>=0.112.0,<0.113.0)",
     "psycopg[binary] (>=3.3.6,<4.0.0)",
     "gunicorn (>=26.2.0,<27.0.0)",
     "whitenoise (>=6.12.0,<7.0.0)",

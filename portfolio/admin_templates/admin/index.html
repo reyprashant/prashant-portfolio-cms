@@ -1,0 +1,143 @@
+{% extends "admin/base.html" %}
+{% comment %}
+  Dashboard (/admin/). Data: portfolio/dashboard.py. Styles: portfolio/static/portfolio/admin.css.
+  Written for a non-technical editor: plain words, every card is a link.
+{% endcomment %}
+{% load i18n humanize %}
+
+{% block title %}Dashboard | {{ site_title }}{% endblock %}
+
+{% block branding %}{% include "unfold/helpers/site_branding.html" %}{% endblock %}
+
+{% block content %}
+<div class="pa">
+  <header class="pa-hello">
+    <div>
+      <p class="pa-eyebrow">prashantadhikari.com</p>
+      <h1 class="pa-h1">Hello, {{ greeting_name }}.</h1>
+      <p class="pa-lead">
+        Everything on the website, in one place. Pick a page below to change its text and photos,
+        or switch on <strong>Edit on the website</strong> and click what you want to change.
+        {% if last_change %}Last change: {{ last_change|naturaltime }}.{% endif %}
+      </p>
+    </div>
+    <div class="pa-actions">
+      <a class="pa-btn pa-btn-ghost" href="/" target="_blank" rel="noopener">
+        <span class="material-symbols-outlined">open_in_new</span> View website
+      </a>
+      <a class="pa-btn pa-btn-primary" href="/?edit=1" target="_blank" rel="noopener">
+        <span class="material-symbols-outlined">touch_app</span> Edit on the website
+      </a>
+    </div>
+  </header>
+
+  <section class="pa-kpis" aria-label="Key numbers">
+    {% for kpi in kpis %}
+      <a class="pa-kpi" href="{{ kpi.link }}">
+        <span class="pa-kpi-icon material-symbols-outlined">{{ kpi.icon }}</span>
+        <span class="pa-kpi-value">{{ kpi.value|intcomma }}</span>
+        <span class="pa-kpi-label">{{ kpi.label }}</span>
+        <span class="pa-kpi-note">{{ kpi.note }}</span>
+      </a>
+    {% endfor %}
+  </section>
+
+  <div class="pa-grid-2">
+    <section class="pa-panel" aria-labelledby="pages-title">
+      <div class="pa-panel-head">
+        <h2 id="pages-title" class="pa-h2">Your website pages</h2>
+        <p class="pa-muted">Open a page to see it block by block, exactly in the order visitors see it.</p>
+      </div>
+      <div class="pa-pages">
+        {% for page in pages %}
+          <a class="pa-page" href="{{ page.link }}">
+            <span class="pa-page-icon material-symbols-outlined">{{ page.icon }}</span>
+            <span class="pa-page-text">
+              <span class="pa-page-title">{{ page.title }}</span>
+              <span class="pa-muted">{{ page.blocks }} block{{ page.blocks|pluralize }} · {{ page.path }}</span>
+            </span>
+            <span class="material-symbols-outlined pa-chevron">chevron_right</span>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <div class="pa-stack">
+      <section class="pa-panel" aria-labelledby="attention-title">
+        <div class="pa-panel-head">
+          <h2 id="attention-title" class="pa-h2">Needs your attention</h2>
+        </div>
+        {% if attention %}
+          <ul class="pa-list">
+            {% for item in attention %}
+              <li>
+                <a class="pa-list-row pa-tone-{{ item.tone }}" href="{{ item.link }}">
+                  <span class="material-symbols-outlined">{{ item.icon }}</span>
+                  <span>{{ item.text }}</span>
+                  <span class="material-symbols-outlined pa-chevron">chevron_right</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="pa-empty"><span class="material-symbols-outlined">check_circle</span> All good. Nothing needs a look.</p>
+        {% endif %}
+      </section>
+
+      <section class="pa-panel" aria-labelledby="quick-title">
+        <div class="pa-panel-head"><h2 id="quick-title" class="pa-h2">Quick actions</h2></div>
+        <div class="pa-quick">
+          {% for action in quick_actions %}
+            <a class="pa-quick-btn" href="{{ action.link }}"{% if action.new_tab %} target="_blank" rel="noopener"{% endif %}>
+              <span class="material-symbols-outlined">{{ action.icon }}</span>{{ action.label }}
+            </a>
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="pa-grid-2">
+    <section class="pa-panel" aria-labelledby="activity-title">
+      <div class="pa-panel-head"><h2 id="activity-title" class="pa-h2">Recent changes</h2></div>
+      {% if activity %}
+        <ul class="pa-list">
+          {% for row in activity %}
+            <li>
+              {% if row.link %}<a class="pa-list-row" href="{{ row.link }}">{% else %}<div class="pa-list-row">{% endif %}
+                <span class="material-symbols-outlined">history</span>
+                <span><strong>{{ row.who }}</strong> {{ row.what }}: {{ row.object|truncatechars:60 }}
+                  <span class="pa-muted">· {{ row.when|naturaltime }}</span></span>
+              {% if row.link %}</a>{% else %}</div>{% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p class="pa-empty">No changes yet. Your edits will be listed here.</p>
+      {% endif %}
+    </section>
+
+    <section class="pa-panel" aria-labelledby="messages-title">
+      <div class="pa-panel-head">
+        <h2 id="messages-title" class="pa-h2">Latest messages</h2>
+        <a class="pa-link" href="{% url 'admin:contact_contactsubmission_changelist' %}">All messages</a>
+      </div>
+      {% if recent_messages %}
+        <ul class="pa-list">
+          {% for message in recent_messages %}
+            <li>
+              <a class="pa-list-row" href="{% url 'admin:contact_contactsubmission_change' message.pk %}">
+                <span class="material-symbols-outlined">{% if message.is_read %}drafts{% else %}mark_email_unread{% endif %}</span>
+                <span>{% if not message.is_read %}<strong>{% endif %}{{ message.name }}{% if not message.is_read %}</strong>{% endif %}
+                  <span class="pa-muted">· {{ message.subject|default:message.message|truncatechars:50 }} · {{ message.created_at|naturaltime }}</span></span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p class="pa-empty">No messages yet. Messages from the contact form appear here.</p>
+      {% endif %}
+    </section>
+  </div>
+</div>
+{% endblock %}

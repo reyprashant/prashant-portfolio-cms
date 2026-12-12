@@ -15,26 +15,17 @@ This repository started as a clone of [hexa01/django-portfolio-template](https:/
                           └── after each save: POST /api/revalidate ──▶ site refreshes
 ```
 
-## What you can edit
+## For editors
 
-| Admin screen | What it controls on the site |
-| --- | --- |
-| **Core > Site profile** | Name, job title, tagline, email, location, social links, and (inline) work email, phone, roles, home page H1 and hero photos |
-| **Portfolio site > Pages** | SEO title, search description and "last updated" date of each page |
-| **Portfolio site > Sections** | Every section heading, intro, button and section image (34 of them, filterable by page) |
-| **Portfolio site > Stats, What I do cards, Programmes, Pillars** | The home page lists |
-| **Portfolio site > Organisations** | The home page organisation list and the footer "Places" |
-| **Portfolio site > Testimonials** | "In their words" |
-| **Portfolio site > Roles** | Work page ventures and earlier roles; Community page current and past roles |
-| **Portfolio site > Events** | Community page events (the first one shows first) |
-| **Portfolio site > Timeline entries, Story chapters, Bios** | The About page |
-| **Core > Education, Skill groups** | About page education and skills |
-| **Portfolio site > Privacy sections** | The privacy policy |
-| **Blog > Posts, Categories, Tags** | Blog posts in Markdown, with cover, tags, drafts, scheduling and "first published in" |
-| **Core > Images** | The image library: upload once, use anywhere |
-| **Contact > Contact submissions** | Messages sent through the site's contact form |
+Sign in at **prashantadhikari.com/admin**. The admin is built for people who are not developers:
 
-Every list has an **order** number and a **visible** tick box, both editable from the list page. Changes appear on the site within seconds. See [documentation/EDITING.md](documentation/EDITING.md) for a tour.
+- **Dashboard:** key numbers (posts, unread messages, content items, images), a card for every website page, a "needs your attention" list, quick actions, recent changes and messages.
+- **Page editor:** each website page shown block by block, in the order visitors see it, with the current text and pictures. Click anything to edit it; Save returns to the same place.
+- **Edit on the website:** opens the real site with an orange Edit button on every section.
+- **Lists:** drag to reorder; untick Visible to hide an item without deleting it.
+- **Plain language** labels and help on every field, and a warning before you leave unsaved changes.
+
+The guide for editors is [documentation/EDITING.md](documentation/EDITING.md).
 
 ## Run it locally (no Docker needed)
 
@@ -68,12 +59,20 @@ With Docker and PostgreSQL instead: `cp .env.example .env`, set the values, `doc
 ## Project layout
 
 ```
-portfolio/   content models, admin, import command, revalidation signals, headless middleware
+portfolio/   content models, admin (Unfold theme), dashboard, page editor, sign-in protection,
+             import command, revalidation signals, headless middleware
+  page_map.py          every website page block by block (drives the page editor and edit mode)
+  admin_settings.py    admin look and sidebar
+  admin_templates/     dashboard template
   seed/      the site's content exported from the frontend (portfolio.json + images)
 api/         JSON views and serializers for the frontend, tests
 core/ blog/ contact/ projects/   upstream apps (profile, image library, posts, messages)
 config/      settings and URLs
 ```
+
+## Dependencies
+
+Installs use `requirements.txt` (pinned, including `django-unfold==0.112.0` for the admin theme). `pyproject.toml` lists the same packages for Poetry; run `poetry lock` once to bring `poetry.lock` up to date with it.
 
 ## Tests
 
@@ -81,7 +80,7 @@ config/      settings and URLs
 SECRET_KEY=dev .venv/bin/python manage.py test
 ```
 
-The `api` tests cover the import, the API contract, the contact endpoint, headless mode, revalidation, every admin screen, and sign-in (hint, lockout, dashboard). Two upstream tests use PostgreSQL full-text search and fail on SQLite; they pass on PostgreSQL.
+The `api` tests cover the import, the API contract, the contact endpoint, headless mode, revalidation, every admin screen, sign-in (hint, lockout), the dashboard, every page editor and the return-to-page flow. Two upstream tests use PostgreSQL full-text search and fail on SQLite; they pass on PostgreSQL.
 
 ## Licence
 

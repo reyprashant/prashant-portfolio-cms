@@ -1,19 +1,29 @@
 {% extends "admin/login.html" %}
 {% comment %}
-  The standard admin sign-in page plus: the password hint after repeated failures, the number of tries left,
-  and the lockout message. See portfolio/admin_login.py.
+  The sign-in page (Unfold's), plus: the password hint after repeated failures, the number of tries left, and
+  the lockout message. See portfolio/admin_login.py.
 {% endcomment %}
 
 {% block content %}
 {% if locked_out %}
-  <p class="errornote">Too many failed sign-in attempts from this connection. Try again in {{ minutes }} minutes.</p>
+  {% include "unfold/helpers/unauthenticated_title.html" with title=site_title subtitle="Sign-in paused" %}
+  <div class="pa-back-banner" style="margin-top:8px">
+    <span class="material-symbols-outlined">lock_clock</span>
+    <span>Too many failed sign-in attempts from this connection. Try again in {{ minutes }} minutes.</span>
+  </div>
 {% else %}
   {{ block.super }}
+{% endif %}
+{% endblock %}
+
+{% block login_after %}
   {% if password_hint %}
-    <p class="help" style="margin-top:16px">Password hint: <strong>{{ password_hint }}</strong></p>
+    <div class="pa-back-banner" style="margin-top:20px">
+      <span class="material-symbols-outlined">key</span>
+      <span>Password hint: <strong>{{ password_hint }}</strong></span>
+    </div>
   {% endif %}
   {% if attempts_left is not None and attempts_left <= 5 %}
-    <p class="help">{{ attempts_left }} tr{{ attempts_left|pluralize:"y,ies" }} left before sign-in is locked for a while.</p>
+    <p style="margin-top:12px;font-size:13px;opacity:.75">{{ attempts_left }} tr{{ attempts_left|pluralize:"y,ies" }} left before sign-in pauses for a while.</p>
   {% endif %}
-{% endif %}
 {% endblock %}

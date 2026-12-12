@@ -47,11 +47,12 @@ class ImageRef(models.Model):
 
     image = models.ForeignKey(
         Image, null=True, blank=True, on_delete=models.SET_NULL, related_name='+',
-        help_text='Pick from the image library (Core > Images) or add a new one with the + button.',
+        verbose_name='picture',
+        help_text='Choose a picture from the image library, or upload a new one with the + button.',
     )
     image_position = models.CharField(
-        max_length=20, blank=True,
-        help_text='Optional CSS object-position for cropping, e.g. "50% 20%" keeps the top of the photo.',
+        'picture crop', max_length=20, blank=True,
+        help_text='Optional. Which part of the photo stays in view: "50% 20%" keeps the top, "50% 50%" the middle.',
     )
 
     class Meta:
@@ -180,8 +181,8 @@ class Section(ImageRef):
 class Stat(Ordered):
     """A figure in the home page proof strip."""
 
-    value = models.CharField(max_length=20, help_text='e.g. "150+"')
-    label = models.CharField(max_length=120)
+    value = models.CharField('number', max_length=20, help_text='e.g. "150+"')
+    label = models.CharField('what it counts', max_length=120)
 
     def __str__(self):
         return f'{self.value} {self.label}'
@@ -196,10 +197,10 @@ class FeatureCard(Ordered, ImageRef):
     category = models.CharField(max_length=120, help_text='Small line above the title, e.g. "Founder and CEO · Since August 2026".')
     title = models.CharField(max_length=120)
     body = models.TextField()
-    primary_label = models.CharField(max_length=60)
-    primary_href = models.CharField(max_length=300)
-    secondary_label = models.CharField(max_length=60, blank=True)
-    secondary_href = models.CharField(max_length=300, blank=True)
+    primary_label = models.CharField('button text', max_length=60)
+    primary_href = models.CharField('button link', max_length=300, help_text='"/work#zenox" or a full https:// address.')
+    secondary_label = models.CharField('second link text', max_length=60, blank=True)
+    secondary_href = models.CharField('second link', max_length=300, blank=True)
 
     class Meta(Ordered.Meta):
         verbose_name = 'what I do card'
@@ -211,12 +212,12 @@ class FeatureCard(Ordered, ImageRef):
 class Programme(Ordered):
     """A row in the home page "numbers and programmes" list."""
 
-    figure = models.CharField(max_length=20, help_text='e.g. "1,500+" or "1st"')
-    figure_label = models.CharField(max_length=40, help_text='e.g. "people"')
+    figure = models.CharField('big number', max_length=20, help_text='e.g. "1,500+" or "1st"')
+    figure_label = models.CharField('word under the number', max_length=40, help_text='e.g. "people"')
     name = models.CharField(max_length=120)
     role = models.CharField(max_length=150)
     line = models.TextField()
-    href = models.CharField(max_length=300, help_text='Where the row links, e.g. "/community#events".')
+    href = models.CharField('links to', max_length=300, help_text='Where the row links, e.g. "/community#events".')
     featured = models.BooleanField(default=False, help_text='Shown as the large lead row. Use for one programme only.')
 
     class Meta(Ordered.Meta):
@@ -257,7 +258,7 @@ class Organisation(Ordered, ImageRef):
     role = models.CharField(max_length=150)
     dates = models.CharField(max_length=60, blank=True, help_text='Free text, e.g. "2024 to 2025".')
     kind = models.CharField(max_length=20, choices=Kind.choices)
-    href = models.URLField(blank=True)
+    href = models.URLField('website', blank=True)
     in_footer = models.BooleanField('in footer "Places"', default=False)
 
     class Meta(Ordered.Meta):
@@ -299,8 +300,8 @@ class Role(Ordered, ImageRef):
     dates = models.CharField(max_length=80, blank=True, help_text='Free text, e.g. "August 2026 to present".')
     about = models.TextField(blank=True, help_text='One line about the organisation, shown before the points.')
     points = models.TextField(blank=True, help_text='What you did there, one per line.')
-    link_label = models.CharField(max_length=120, blank=True)
-    link_href = models.URLField(blank=True)
+    link_label = models.CharField('link text', max_length=120, blank=True)
+    link_href = models.URLField('link address', blank=True)
 
     class Meta(Ordered.Meta):
         ordering = ['section', 'order', 'id']
