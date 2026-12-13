@@ -9,6 +9,7 @@ All settings come from environment variables, read from `.env` in development an
 | `HEADLESS` | `False` | `True` in production: every path except `/admin/`, `/api/`, `/media/`, `/static/` and `/health/` redirects (301) to the same path on `FRONTEND_URL`, robots.txt disallows everything, and responses carry `X-Robots-Tag: noindex`. It also sets `SITE_INDEXABLE=False`. |
 | `FRONTEND_URL` | empty | The public site, e.g. `https://prashantadhikari.com`. Target of headless redirects. |
 | `CMS_PUBLIC_URL` | empty | The public origin the CMS is reached at: `https://prashantadhikari.com` when the admin shares the site's domain. Image URLs in the API are made absolute with it. Without it they are relative and the frontend cannot load them. |
+| `SERVE_MEDIA` | `False` | `True` when nginx proxies `/media/` to the CMS instead of reading the folder with `alias`. Django then serves uploaded files itself (with `DEBUG` off it otherwise returns 404 for them). |
 | `FRONTEND_REVALIDATE_URL` | empty | e.g. `https://prashantadhikari.com/api/revalidate`. Called after every content change. |
 | `FRONTEND_REVALIDATE_SECRET` | empty | Shared secret for that call. Must equal `CMS_REVALIDATE_SECRET` on the frontend. Both revalidate values must be set, or no call is made. |
 | `CMS_API_TOKEN` | empty | Shared secret the frontend uses to store contact messages. Must equal `CMS_API_TOKEN` on the frontend. Empty: the contact endpoint refuses every request. |

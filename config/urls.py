@@ -2,12 +2,13 @@ from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.contrib.sitemaps.views import sitemap
-from django.urls import include, path
+from django.urls import include, path, re_path
 from django.views.generic import TemplateView
 
 from blog.feeds import PostFeed
 from core.sitemaps import SITEMAPS
 from core.views import markdown_images, markdown_preview
+from portfolio.media import serve_media
 
 urlpatterns = [
     path('admin/markdown-preview/', markdown_preview, name='markdown-preview'),
@@ -27,3 +28,6 @@ urlpatterns = [
 
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+elif settings.SERVE_MEDIA:
+    # Production without an nginx alias for /media/ (portfolio/media.py). First, so no page route can shadow it.
+    urlpatterns.insert(0, re_path(r'^media/(?P<path>.*)$', serve_media, name='media'))

@@ -194,6 +194,9 @@ CMS_PUBLIC_URL = env('CMS_PUBLIC_URL', default='')
 # https://prashantadhikari.com/api/revalidate. Both must be set, the secret must match the frontend's.
 FRONTEND_REVALIDATE_URL = env('FRONTEND_REVALIDATE_URL', default='')
 FRONTEND_REVALIDATE_SECRET = env('FRONTEND_REVALIDATE_SECRET', default='')
+# Serve uploaded files (/media/) from Django with DEBUG off, for servers where nginx proxies /media/ to the CMS
+# instead of reading the folder with `alias` (portfolio/media.py).
+SERVE_MEDIA = env.bool('SERVE_MEDIA', default=False)
 # Shared secret the frontend sends to store contact form messages (POST /api/v1/contact/).
 CMS_API_TOKEN = env('CMS_API_TOKEN', default='')
 
